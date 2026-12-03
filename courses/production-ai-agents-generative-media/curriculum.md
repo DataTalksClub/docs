@@ -10,16 +10,16 @@ has_children: false
 
 The course has a welcome session, four modules, and a capstone project. You build one system, a Personalized Media Factory, and each module adds a layer: make it work, make it intelligent, make it scale, make it production-ready.
 
-For the canonical curriculum (videos, code, exact homework), see the [GitHub repository](https://github.com/DataTalksClub/open-source-llm-zoomcamp). All times are CET, and modules run Monday to Sunday. Materials and dates may change.
+For the canonical curriculum (videos, code, exact homework), see the [GitHub repository](https://github.com/DataTalksClub/production-ai-agents-for-media-generation). All times are CET, and modules run Monday to Sunday. Materials and dates may change.
 
 ## Schedule
 
 - Tuesday, November 10, 2026: Module 0, Welcome, live (together with the pre-course Live Q&A).
 - Monday, November 16, 2026: course launch, live.
-- November 16 to 29: Module 1 (two weeks). Homework 1 and the capstone proposal.
-- November 30 to December 6: Module 2. Homework 2, due Monday, December 7.
-- December 7 to 13: Module 3. Homework 3 (leaderboard), due Monday, December 14.
-- December 14 to 20: Module 4. Capstone brief, no homework.
+- November 16 to December 6: Module 1 (three weeks). Homework 1 (due Monday, December 7, 23:59 UTC) and the capstone proposal.
+- December 7 to 13: Module 2. Homework 2, due Monday, December 14, 23:59 UTC.
+- December 14 to 20: Module 3. Homework 3 (leaderboard), due Monday, December 21, 23:59 UTC.
+- December 21 to 27: Module 4. Capstone brief, no homework (teaching ends Sunday, December 27).
 - Friday, January 15, 2027: capstone submission, attempt 1.
 - Friday, January 22, 2027: peer review, attempt 1.
 - Friday, January 29, 2027: capstone submission, attempt 2.
