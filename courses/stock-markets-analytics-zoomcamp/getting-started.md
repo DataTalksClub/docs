@@ -8,6 +8,8 @@ has_children: false
 
 # Getting Started
 
+See the [Stock Markets Analytics Zoomcamp course page](https://datatalks.club/courses/sma-zoomcamp).
+
 For the cross-course onboarding, read [Joining a Cohort]({{ '/courses/zoomcamp-logistics/joining/' | relative_url }}) first. It covers registration, account setup, calendar, and newsletter updates.
 
 This page covers the Stock Market Analytics Zoomcamp specifics.

@@ -9,6 +9,8 @@ has_children: true
 
 # Machine Learning Zoomcamp
 
+See the [Machine Learning Zoomcamp course page](https://datatalks.club/courses/ml-zoomcamp).
+
 Welcome to the 5th edition of the Machine Learning Zoomcamp. It is a completely free, hands-on course that attracts thousands of participants each year.
 
 ## Docs order

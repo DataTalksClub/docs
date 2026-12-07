@@ -8,6 +8,8 @@ has_children: false
 
 # Curriculum
 
+See the [Machine Learning Zoomcamp syllabus](https://datatalks.club/courses/ml-zoomcamp).
+
 The Machine Learning Zoomcamp covers nine main modules plus project work. Each module has video lectures, reading material, and a homework assignment.
 
 For the canonical curriculum (videos, code, exact homework questions), see the [GitHub repository](https://github.com/DataTalksClub/machine-learning-zoomcamp).

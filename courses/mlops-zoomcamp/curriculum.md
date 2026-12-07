@@ -8,6 +8,8 @@ has_children: false
 
 # Curriculum
 
+See the [MLOps Zoomcamp syllabus](https://datatalks.club/courses/mlops-zoomcamp).
+
 The MLOps Zoomcamp covers six main modules plus a final project. Each module has video lectures, hands-on material, and a homework assignment.
 
 For the canonical curriculum (videos, code, exact homework questions), see the [GitHub repository](https://github.com/DataTalksClub/mlops-zoomcamp).

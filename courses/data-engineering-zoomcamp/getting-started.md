@@ -8,6 +8,8 @@ has_children: false
 
 # Getting Started
 
+See the [Register for Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp).
+
 For the cross-course onboarding, read [Joining a Cohort]({{ '/courses/zoomcamp-logistics/joining/' | relative_url }}) first. It covers registration, account setup, calendar, and newsletter updates.
 
 This page covers the Data Engineering Zoomcamp specifics.

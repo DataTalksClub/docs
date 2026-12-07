@@ -9,6 +9,8 @@ has_children: true
 
 # LLM Zoomcamp
 
+See the [LLM Zoomcamp course page (syllabus and registration)](https://datatalks.club/courses/llm-zoomcamp).
+
 The LLM Zoomcamp is a free, hands-on course on building real-world applications with Large Language Models. Each cohort runs once a year and focuses on AI engineering. You use hosted LLMs such as OpenAI and Groq to build, evaluate, and monitor production-style RAG systems.
 
 The 2026 edition runs from June through the end of summer. It lasts about 10 weeks. Module 1 takes roughly two weeks. The remaining modules take about one week each. The final project takes three weeks.

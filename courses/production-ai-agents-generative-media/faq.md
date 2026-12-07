@@ -24,7 +24,7 @@ No. The models run as Jobs and Endpoints on Nebius Serverless AI, so there is no
 
 ## Can I apply after the course starts?
 
-Yes, until Monday, November 30, 2026. The course starts on Monday, November 16, and Module 1 runs two weeks, so you can catch up. [Apply here](https://courses.datatalks.club/register/production-ai-agents-generative-media/).
+Yes, until Monday, November 30, 2026. The course starts on Monday, November 16, and Module 1 runs two weeks, so you can catch up. [Apply here](https://datatalks.club/courses/production-ai-agents-generative-media).
 
 ## Do I have to attend live sessions?
 

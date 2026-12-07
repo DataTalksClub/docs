@@ -44,7 +44,7 @@ The course is mostly self-paced. Only a kickoff and occasional updates are strea
 
 ## Course Platform
 
-The [course management platform](https://courses.datatalks.club/ml-zoomcamp-2025/) is where you submit homework, track your progress, and submit your projects.
+The [course management platform](https://datatalks.club/courses/ml-zoomcamp) is where you submit homework, track your progress, and submit your projects.
 
 <div align="center">
   <img src="{{ '/assets/images/ml-zoomcamp/ml-zoomcamp-course-platform-schedule.png' | relative_url }}" alt="ML Zoomcamp course platform schedule" width="80%">

@@ -16,7 +16,7 @@ For the shared onboarding steps, read [Joining a Cohort]({{ '/courses/zoomcamp-l
 
 We keep all course materials in the repository. Open module folders such as `01-ai-native-workflow` or `03-deployment`, and find cohort-specific homework under `cohorts/2026`.
 
-Create an account on the [2026 course platform](https://courses.datatalks.club/ai-dev-tools-2026/) to see the schedule, submit homework and the final project, and track your score. Registration for email updates and the course-platform account are separate.
+Create an account on the [2026 course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) to see the schedule, submit homework and the final project, and track your score. Registration for email updates and the course-platform account are separate.
 
 ## Join the Slack channel
 

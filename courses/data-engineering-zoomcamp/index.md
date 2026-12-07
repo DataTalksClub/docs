@@ -9,6 +9,8 @@ has_children: true
 
 # Data Engineering Zoomcamp 2026
 
+See the [Data Engineering Zoomcamp course page: dates and registration](https://datatalks.club/courses/de-zoomcamp).
+
 Data Engineering Zoomcamp returns for its 5th edition. It's a free, intensive course designed to take you from data engineering fundamentals to building production-grade data pipelines. It's run by [DataTalks.Club](https://datatalks.club), a community dedicated to AI and Data education.
 
 The course runs for 10 weeks: 7 weeks of modules plus 3 weeks for the final project. You'll learn to build production-grade data pipelines from scratch using industry-standard tools.

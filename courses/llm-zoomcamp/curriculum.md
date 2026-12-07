@@ -8,6 +8,8 @@ has_children: false
 
 # Curriculum
 
+See the [LLM Zoomcamp course page](https://datatalks.club/courses/llm-zoomcamp).
+
 The LLM Zoomcamp covers the core flow for building LLM applications. You work with RAG, agents, vector search, and orchestration. You also work with evaluation and monitoring. The course covers production practices and a capstone project. Each module has video lectures, code, and usually a homework assignment.
 
 For the canonical curriculum (videos, code, exact homework questions), see the [GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).

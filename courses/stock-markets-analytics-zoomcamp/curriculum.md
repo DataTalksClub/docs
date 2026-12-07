@@ -8,6 +8,8 @@ has_children: false
 
 # Curriculum
 
+See the [dates and registration for the current cohort](https://datatalks.club/courses/sma-zoomcamp).
+
 The Stock Market Analytics Zoomcamp covers five modules plus a final project. Each module has a lecture and a homework assignment.
 
 The modules build on each other. You start with data sources, combine them into one dataset, train a model on it, define a trading strategy on top of the predictions, and finally automate the whole workflow.

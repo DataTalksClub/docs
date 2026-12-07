@@ -49,7 +49,7 @@ For how live sessions work in general (timing, where to watch, recordings), see 
 
 ## Course Platform
 
-Use the [LLM Zoomcamp 2026 course page](https://courses.datatalks.club/llm-zoomcamp-2026/) on the course management platform. There you submit homework, track progress, and submit your project.
+Use the [LLM Zoomcamp 2026 course page](https://datatalks.club/courses/llm-zoomcamp) on the course management platform. There you submit homework, track progress, and submit your project.
 
 For the platform UI in detail, see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
 

@@ -8,6 +8,8 @@ has_children: false
 
 # Curriculum
 
+See the [Data Engineering Zoomcamp modules and lessons](https://datatalks.club/courses/de-zoomcamp).
+
 The Data Engineering Zoomcamp covers six modules over seven weeks plus the final project. Each module has video lectures, reading material, and a homework assignment.
 
 For the canonical curriculum (videos, code, exact homework questions), see the [GitHub repository](https://github.com/DataTalksClub/data-engineering-zoomcamp).
