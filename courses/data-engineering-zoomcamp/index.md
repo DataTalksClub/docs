@@ -1,9 +1,9 @@
 ---
 title: "Data Engineering Zoomcamp"
 layout: default
-nav_order: 3
+nav_order: 2
 parent: Courses
-description: "Data Engineering Zoomcamp 2026 - Free data engineering course"
+description: "Data engineering from Docker to batch and stream processing"
 has_children: true
 ---
 

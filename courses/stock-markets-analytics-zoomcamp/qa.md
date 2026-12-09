@@ -1,7 +1,7 @@
 ---
 title: "Q&A"
 layout: default
-nav_order: 8
+nav_order: 21
 parent: Stock Market Analytics Zoomcamp
 has_children: false
 ---

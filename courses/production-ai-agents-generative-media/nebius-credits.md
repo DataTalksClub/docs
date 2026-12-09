@@ -1,7 +1,7 @@
 ---
 title: "Nebius Credits"
 layout: default
-nav_order: 5
+nav_order: 21
 parent: Production AI Agents for Generative Media
 has_children: false
 ---

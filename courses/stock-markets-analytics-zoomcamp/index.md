@@ -1,9 +1,9 @@
 ---
 title: "Stock Market Analytics Zoomcamp"
 layout: default
-nav_order: 7
+nav_order: 6
 parent: Courses
-description: "Free, hands-on course on analytics and predictive modeling for stock markets"
+description: "Analyze stock data and test trading strategies in Python"
 has_children: true
 ---
 

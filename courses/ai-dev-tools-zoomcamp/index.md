@@ -1,9 +1,9 @@
 ---
 title: "AI Dev Tools Zoomcamp"
 layout: default
-nav_order: 6
+nav_order: 4
 parent: Courses
-description: "Free, hands-on course on AI-native software engineering"
+description: "Build, test and deploy software with AI coding tools"
 has_children: true
 ---
 

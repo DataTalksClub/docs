@@ -1,9 +1,9 @@
 ---
 title: "LLM Zoomcamp"
 layout: default
-nav_order: 4
+nav_order: 3
 parent: Courses
-description: "Free, hands-on course on building RAG and AI applications with Large Language Models"
+description: "Build and evaluate RAG applications with hosted LLMs"
 has_children: true
 ---
 

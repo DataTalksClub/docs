@@ -1,7 +1,7 @@
 ---
 title: "AI Shipping Labs"
 layout: default
-nav_order: 9
+nav_order: 21
 parent: LLM Zoomcamp
 has_children: false
 ---

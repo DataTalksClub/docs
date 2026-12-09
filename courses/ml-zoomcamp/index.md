@@ -1,9 +1,9 @@
 ---
 title: "Machine Learning Zoomcamp"
 layout: default
-nav_order: 2
+nav_order: 5
 parent: Courses
-description: "Free, hands-on Machine Learning course"
+description: "Machine learning from linear regression to Kubernetes"
 has_children: true
 ---
 

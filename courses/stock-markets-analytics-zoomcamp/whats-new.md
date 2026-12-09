@@ -1,7 +1,7 @@
 ---
 title: "What's New"
 layout: default
-nav_order: 5
+nav_order: 20
 parent: Stock Market Analytics Zoomcamp
 has_children: false
 ---

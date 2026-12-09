@@ -1,9 +1,9 @@
 ---
 title: "MLOps Zoomcamp"
 layout: default
-nav_order: 5
+nav_order: 7
 parent: Courses
-description: "Free, hands-on MLOps course on productionizing ML services"
+description: "Track, deploy and monitor ML models in production"
 has_children: true
 ---
 

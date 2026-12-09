@@ -2,14 +2,14 @@
 title: Home
 layout: default
 nav_order: 1
-description: "A collection of notes and resources for the DataTalks.Club Zoomcamps, our free courses."
+description: "How DataTalks.Club free courses and community work: Zoomcamp guides, course logistics, Slack, community guidelines and events."
 permalink: /
 ---
 
-# DataTalks.Club Zoomcamps Notes and Resources
+# DataTalks.Club Docs
 {: .fs-9 }
 
-A comprehensive collection of notes and resources for the DataTalks.Club Zoomcamps. These are our free courses on data engineering, machine learning, and AI.
+How our free courses and community work: Zoomcamp guides, course logistics, Slack and community guidelines, events.
 {: .fs-6 .fw-300 }
 
 ## Community

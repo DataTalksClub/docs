@@ -3,7 +3,7 @@ title: "Production AI Agents for Generative Media"
 layout: default
 nav_order: 8
 parent: Courses
-description: "Free, application-only course by Nebius and DataTalks.Club on agents that run image, video, and audio models on serverless GPUs"
+description: "Agents that run image, video and audio models, with Nebius"
 has_children: true
 ---
 
