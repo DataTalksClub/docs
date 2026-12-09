@@ -5,6 +5,7 @@ nav_order: 5
 parent: Courses
 description: "Machine learning from linear regression to Kubernetes"
 has_children: true
+hub_card: true
 ---
 
 # Machine Learning Zoomcamp

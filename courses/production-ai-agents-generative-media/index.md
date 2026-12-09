@@ -5,6 +5,7 @@ nav_order: 8
 parent: Courses
 description: "Agents that run image, video and audio models, with Nebius"
 has_children: true
+hub_card: true
 ---
 
 # Production AI Agents for Generative Media

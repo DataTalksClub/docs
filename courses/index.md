@@ -4,6 +4,16 @@ layout: default
 nav_order: 4
 has_children: true
 has_toc: false
+# The pages every course card on the /docs/ hub links to, in this order.
+# A course that lacks one shows fewer links. The website sync fails if a
+# title here matches no course page, so rename pages here too.
+hub_card_pages:
+  - Prerequisites
+  - Getting Started
+  - Curriculum
+  - Environment Setup
+  - Project
+  - Resources
 ---
 
 # Courses

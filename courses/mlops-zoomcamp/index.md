@@ -5,6 +5,7 @@ nav_order: 7
 parent: Courses
 description: "Track, deploy and monitor ML models in production"
 has_children: true
+hub_card: true
 ---
 
 # MLOps Zoomcamp

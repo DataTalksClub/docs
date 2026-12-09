@@ -5,6 +5,7 @@ nav_order: 2
 parent: Courses
 description: "Data engineering from Docker to batch and stream processing"
 has_children: true
+hub_card: true
 ---
 
 # Data Engineering Zoomcamp 2026

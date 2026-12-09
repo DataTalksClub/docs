@@ -5,6 +5,7 @@ nav_order: 4
 parent: Courses
 description: "Build, test and deploy software with AI coding tools"
 has_children: true
+hub_card: true
 ---
 
 # AI Dev Tools Zoomcamp

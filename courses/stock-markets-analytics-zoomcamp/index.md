@@ -5,6 +5,7 @@ nav_order: 6
 parent: Courses
 description: "Analyze stock data and test trading strategies in Python"
 has_children: true
+hub_card: true
 ---
 
 # Stock Market Analytics Zoomcamp

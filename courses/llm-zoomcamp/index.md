@@ -5,6 +5,7 @@ nav_order: 3
 parent: Courses
 description: "Build and evaluate RAG applications with hosted LLMs"
 has_children: true
+hub_card: true
 ---
 
 # LLM Zoomcamp
