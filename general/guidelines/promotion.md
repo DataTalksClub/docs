@@ -10,6 +10,28 @@ grand_parent: General
 
 Promoting your work is welcome for both companies and individuals. Sharing valuable content, events, and tools benefits our entire community. To keep our workspace organized, use the right channels and follow these guidelines.
 
+## Topics that fit
+
+Promotions must be about data science, machine learning, data engineering, or analytics. Closely related fields are fine too.
+
+Examples that fit:
+
+- A course, book, or article about data engineering, ML, or analytics
+- A meetup or conference about data science or AI
+- An open-source data or ML tool
+- A study group or community about data engineering, ML, or analytics, on any platform
+
+Examples that don't fit:
+
+- SEO, link building, backlink exchanges, and guest posting
+- A WhatsApp, Telegram, or Discord community about SEO or digital marketing
+- General marketing, sales, or business services
+- Coupons and products unrelated to data
+
+What counts is the topic, not the platform. An invitation to a WhatsApp group about data engineering is fine in `#shameless-promotion`. An invitation to a WhatsApp group about SEO isn't, even if it follows the template.
+
+See [Non-relevant promotions](#non-relevant-promotions) for more examples.
+
 ## Promotion channels
 
 We have four dedicated channels for promotions:
@@ -243,5 +265,11 @@ Examples of content not relevant for this community:
 - General sales tools unrelated to data
 - Wellness apps unrelated to data science
 - General business services with no data science connection
+- SEO, link building, and backlink exchanges
+- Invitations to communities about SEO or digital marketing, for example "Join our SEO WhatsApp community"
+
+We judge an invitation to a community (WhatsApp, Telegram, Discord, Slack, or anything else) by its topic. A community about data engineering, ML, or analytics is relevant. A community about SEO isn't.
 
 Such messages will be removed without a warning. If you repeatedly post irrelevant content, you may be banned.
+
+Selling link building, backlinks, guest posts, or sponsored posts is spam, not just an off-topic promotion. It leads to an immediate ban.
