@@ -38,7 +38,7 @@ Format: `**[Illustration placeholder: description - timestamp ~MM:SS]**`
 
 Only add illustrations when text alone is insufficient to understand what's happening:
 
-- **UI screenshots**: Interfaces students need to navigate (GitHub repo, course platform, Slack, etc.)
+- **UI screenshots**: Interfaces students need to navigate (GitHub repo, course pages on datatalks.club, Slack, etc.)
 - **Diagrams**: Architecture diagrams, flowcharts, system layouts described but not shown
 - **Data visualizations**: Charts, graphs, plots containing key information
 - **Code/terminal**: Actual code snippets or terminal output shown on screen

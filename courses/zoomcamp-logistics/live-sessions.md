@@ -8,7 +8,7 @@ grand_parent: Zoomcamp Logistics
 
 # Live Sessions and Recordings
 
-All DataTalks.Club zoomcamps are built around pre-recorded lectures with occasional live sessions. The cadence and number of live sessions vary per cohort and per course. The exact schedule for the current cohort is on the [course management platform](https://courses.datatalks.club/).
+All DataTalks.Club zoomcamps are built around pre-recorded lectures with occasional live sessions. The cadence and number of live sessions vary per cohort and per course. The exact schedule for the current cohort is on the course's page on [datatalks.club](https://datatalks.club/courses).
 
 Two kinds of live sessions happen during a cohort:
 

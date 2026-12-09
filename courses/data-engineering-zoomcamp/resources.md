@@ -67,13 +67,13 @@ Cohort playlists include live sessions and extra material:
 
 Cohort playlists are supplementary, so focus on the main playlist first. Explore the cohort playlist for extra insights.
 
-## Course Platform
+## Course Page
 
-The [course management platform](https://courses.datatalks.club/de-zoomcamp-2026/) is where you submit homework, track your progress, and submit your project.
+The [Data Engineering Zoomcamp page](https://datatalks.club/courses/de-zoomcamp) on datatalks.club is where you register, submit homework, track your progress, and submit your project. Each cohort has its own page, for example [Data Engineering Zoomcamp 2026](https://datatalks.club/courses/de-zoomcamp-2026).
 
-<img src="{{ '/assets/images/data-engineering-zoomcamp/launch/course-platform.jpg' | relative_url }}" alt="Course platform interface" width="80%">
+<img src="{{ '/assets/images/zoomcamp-logistics/cohort-page.png' | relative_url }}" alt="Data Engineering Zoomcamp 2026 cohort page on datatalks.club" width="80%">
 
-For the platform UI in detail, see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
+For how submitting works, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}) and [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}) in Zoomcamp Logistics.
 
 ## Slack
 

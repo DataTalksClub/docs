@@ -16,7 +16,7 @@ For the shared onboarding steps, read [Joining a Cohort]({{ '/courses/zoomcamp-l
 
 We keep all course materials in the repository. Open module folders such as `01-ai-native-workflow` or `03-deployment`, and find cohort-specific homework under `cohorts/2026`.
 
-Create an account on the [2026 course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) to see the schedule, submit homework and the final project, and track your score. Registration for email updates and the course-platform account are separate.
+Create an account on datatalks.club and open the [course page](https://datatalks.club/courses/ai-dev-tools-zoomcamp) to see the schedule, submit homework and the final project, and track your score. Registration for email updates and your datatalks.club account are separate.
 
 ## Join the Slack channel
 
@@ -36,6 +36,6 @@ Work through each module in this order:
 1. Start with the [2026 course launch](https://www.youtube.com/watch?v=58pn873XO04) and Module 1, AI-Native Developer Workflow.
 2. Read the README in each module folder for an overview and video links.
 3. Watch the lectures (all pre-recorded) and do the homework.
-4. Finish with the final project, then complete the peer reviews assigned on the course platform.
+4. Finish with the final project, then complete the peer reviews assigned on the course page.
 
 See [Environment Setup]({{ '/courses/ai-dev-tools-zoomcamp/environment-setup/' | relative_url }}) for the tools you'll use.

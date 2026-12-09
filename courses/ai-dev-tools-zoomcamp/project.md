@@ -25,7 +25,7 @@ You choose the idea and the stack:
 - Explain how you gave AI tools context, delegated work, reviewed generated code, and verified the result.
 - Add the agent capabilities, operations, and security work required by the current rubric.
 
-Read the [current project requirements and scoring rubric](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/project) before you start. The course platform contains the exact submission and peer-review deadlines.
+Read the [current project requirements and scoring rubric](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp/tree/main/project) before you start. The course page on datatalks.club shows the exact submission and peer-review deadlines.
 
 ## Certificate
 

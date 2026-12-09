@@ -39,7 +39,7 @@ Most modules use the same video set across cohorts.
 Differences between cohorts:
 
 - The cohort folder under `cohorts/<year>/` has the homework and any cohort-specific changes.
-- The course management platform has the current schedule and deadlines.
+- The cohort page on datatalks.club has the current schedule and deadlines.
 - Tools are sometimes swapped (in the Data Engineering Zoomcamp, Mage replaced Prefect, then Kestra replaced Mage).
 
 When in doubt, follow the current cohort folder and the current README. If a video references an old tool or path, check the current cohort folder for the updated version.
@@ -64,7 +64,7 @@ For catching up after joining late, see [Joining Mid-Cohort]({{ '/courses/zoomca
 
 Use these channels to track the current cohort:
 
-- Course platform: shows the active module and upcoming deadlines.
+- The cohort page on datatalks.club: shows the active module and upcoming deadlines.
 - Slack and Telegram: the course team announces each module there.
 
 ## Modules vs project

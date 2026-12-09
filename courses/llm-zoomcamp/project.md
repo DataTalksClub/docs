@@ -8,9 +8,7 @@ has_children: false
 
 # Project
 
-For the cross-course logistics (deadlines, peer review, certification mechanics), see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}).
-
-For the platform UI (where to submit, commit ID, project gallery), see [Course Management Platform: Projects]({{ '/courses/course-management-platform/projects/' | relative_url }}).
+For the cross-course logistics (deadlines, how to submit, commit ID, peer review, certification mechanics), see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}).
 
 This page covers what is specific to the LLM Zoomcamp: what kind of project to build, how to choose a good idea, and what the reviewers expect to see.
 
@@ -123,7 +121,7 @@ The course teaches RAG without frameworks so that you understand the underlying 
 
 ## Evaluation criteria
 
-Each course defines its own rubric. The platform shows the exact criteria when you review or are reviewed.
+Each course defines its own rubric. The project page on datatalks.club shows the exact criteria (Evaluation criteria) when you submit, review, or are reviewed.
 
 Common criteria for LLM Zoomcamp projects:
 
@@ -136,16 +134,15 @@ Common criteria for LLM Zoomcamp projects:
 - Documentation quality.
 - Bonus: interface, monitoring, deployment, advanced techniques.
 
-The full rubric for the current cohort is on the course platform under the project window.
+The full rubric for the current cohort is on the project page on datatalks.club, under Evaluation criteria.
 
 ## Past projects
 
 Use past projects to calibrate scope:
 
-- [LLM Zoomcamp 2025 project gallery](https://courses.datatalks.club/llm-zoomcamp-2025/projects)
-- [LLM Zoomcamp 2024 project gallery](https://courses.datatalks.club/llm-zoomcamp-2024/projects)
-- Browse other cohorts on the [course platform](https://courses.datatalks.club/).
-- Use the project gallery flow described in [Course Management Platform: Projects]({{ '/courses/course-management-platform/projects/' | relative_url }}).
+- [LLM Zoomcamp 2025 projects](https://datatalks.club/courses/llm-zoomcamp/projects?year=2025)
+- [LLM Zoomcamp 2024 projects](https://datatalks.club/courses/llm-zoomcamp/projects?year=2024)
+- Browse all cohorts in the [LLM Zoomcamp project gallery](https://datatalks.club/courses/llm-zoomcamp/projects). See [Project gallery]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}#project-gallery) for how to use it.
 
 ## Portfolio focus
 

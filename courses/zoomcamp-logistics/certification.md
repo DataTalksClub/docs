@@ -52,7 +52,7 @@ You cannot get the certificate early, even if you finish the project ahead of ti
 
 ## Certificate location
 
-The certificate is delivered through the course platform. Once issued, a "Get certificate" button appears on your dashboard. The certificate is a PDF with a unique URL.
+The certificate is delivered on datatalks.club. Once issued, a "Download Certificate" button appears on the cohort page of your course and on your enrollment page. The certificate is a PDF with a unique URL. It shows the certificate name you set on the enrollment page (see [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}#certificate-name-and-display-name)).
 
 ## Adding to LinkedIn
 

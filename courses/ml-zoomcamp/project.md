@@ -81,7 +81,7 @@ For the canonical list, see the project rubric in the course repo.
 
 ## Evaluation criteria
 
-Each course defines its own rubric. The platform shows the exact criteria when you review or are reviewed.
+Each course defines its own rubric. The project page on datatalks.club shows the exact criteria (Evaluation criteria) when you submit, review, or are reviewed.
 
 Common criteria:
 
@@ -92,7 +92,7 @@ Common criteria:
 - Reproducibility (can the reviewer run your code).
 - Documentation quality.
 
-The full rubric for the current cohort is on the course platform under the project window.
+The full rubric for the current cohort is on the project page on datatalks.club, under Evaluation criteria.
 
 ## Certification
 
@@ -110,8 +110,8 @@ The earliest you can receive your certificate is after the final project's peer-
 
 Use these examples to calibrate scope:
 
-- [ML Zoomcamp 2025 projects](https://courses.datatalks.club/ml-zoomcamp-2025/projects)
-- Browse past cohorts on the [course platform](https://courses.datatalks.club/).
+- [ML Zoomcamp 2025 projects](https://datatalks.club/courses/ml-zoomcamp/projects?year=2025)
+- Browse all cohorts in the [ML Zoomcamp project gallery](https://datatalks.club/courses/ml-zoomcamp/projects).
 
 ## Portfolio focus
 

@@ -8,7 +8,7 @@ grand_parent: Zoomcamp Logistics
 
 # Homework
 
-When homework opens, when it closes, what to do with it. For the platform UI (where to click on the submission page), see [Course Management Platform: Homework]({{ '/courses/course-management-platform/homework/' | relative_url }}).
+When homework opens, when it closes, how to submit it on datatalks.club, and what to do with it.
 
 ## Optional, but recommended
 
@@ -25,16 +25,15 @@ Homework is still worth doing:
 
 The course team adds homework when it opens each module. You find it in the course's GitHub repo at `cohorts/<year>/<module>/homework.md` (path varies slightly per course).
 
-The submission form on the [course platform](https://courses.datatalks.club/) opens when the homework is officially released. Until then, even if you can read the questions in the repo, the form is not yet active.
+The submission form on the course's cohort page on [datatalks.club](https://datatalks.club/courses) opens when the homework is officially released. Until then, even if you can read the questions in the repo, the form is not yet active.
 
 ## Deadlines
 
 Deadlines work like this:
 
-- Strict deadlines, announced on the course platform, Slack, and Telegram.
+- Strict deadlines, announced on the cohort page, Slack, and Telegram.
 - Typically one week to ten days after release.
-- Exact deadline (with time and time zone) is on the course platform.
-- Most platform deadlines are shown in your local time zone.
+- The exact deadline is on the cohort page, shown in your local time zone.
 
 ## After the deadline
 
@@ -47,15 +46,30 @@ After the deadline:
 
 There are no individual extensions. In rare cases, the cohort lead may extend the deadline for everyone. This can happen after a server outage or a bug in the questions. The extension is announced in Slack.
 
-## Submission
+## How to submit
 
-The form on the course platform asks for:
+Log in to datatalks.club and open the cohort page of your course from the [course list](https://datatalks.club/courses). The Homework list shows every assignment of the cohort with its deadline in your timezone.
+
+<img src="{{ '/assets/images/zoomcamp-logistics/cohort-page.png' | relative_url }}" alt="Cohort page on datatalks.club with the homework list" width="80%">
+
+Cohort pages, for example:
+
+- [ML Zoomcamp 2025](https://datatalks.club/courses/ml-zoomcamp-2025)
+- [Data Engineering Zoomcamp 2026](https://datatalks.club/courses/de-zoomcamp-2026)
+- [MLOps Zoomcamp 2025](https://datatalks.club/courses/mlops-zoomcamp-2025)
+
+Open a homework to see its questions and the submission form, for example [Data Engineering Zoomcamp 2026 Homework 1](https://datatalks.club/courses/de-zoomcamp-2026/homework/hw1). The form asks for:
 
 - Your answer to each question (multiple choice, numbers, or short answers).
-- A link to your public GitHub repository for the homework code.
-- Optionally a link to your social media post (earns learning-in-public points).
+- Homework URL - a link to your public GitHub repository for the homework code.
+- Time spent on lectures and on homework, in hours (optional).
+- Learning in public links - links to your social media posts, up to 7 per homework (see [Learning in Public]({{ '/courses/zoomcamp-logistics/learning-in-public/' | relative_url }})).
+- FAQ contribution - a link to your pull request or issue for the [Course FAQ]({{ '/courses/faq/' | relative_url }}) (optional).
+- Problems or comments (optional).
 
-For the platform UI, see [Course Management Platform: Homework]({{ '/courses/course-management-platform/homework/' | relative_url }}).
+You can change your submission until the deadline. Only your last submission counts.
+
+After the deadline, the homework is scored. The homework page then shows the correct answers and your score, and the points appear on the [leaderboard]({{ '/courses/zoomcamp-logistics/leaderboard/' | relative_url }}).
 
 ## Repository contents
 
@@ -96,7 +110,7 @@ Homework format varies:
 - Free-form answers in others.
 - Some mix the two.
 
-The format is described in each module's homework page in the repo. All formats use the same submission flow on the course platform.
+The format is described in each module's homework page in the repo. All formats use the same submission form on datatalks.club.
 
 ## Homework code location
 

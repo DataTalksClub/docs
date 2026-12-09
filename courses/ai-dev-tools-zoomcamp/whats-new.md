@@ -15,7 +15,7 @@ The 2026 cohort starts on August 31, 2026. The course is free, and you can still
 Use these links to join and follow the course:
 
 - [Register for course updates](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register).
-- Use the [2026 course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) for deadlines, submissions, and scores.
+- Use the [course page](https://datatalks.club/courses/ai-dev-tools-zoomcamp) on datatalks.club for deadlines, submissions, and scores.
 - Follow the [course materials](https://github.com/DataTalksClub/ai-dev-tools-zoomcamp) and [YouTube playlist](https://www.youtube.com/playlist?list=PL3MmuxUbc_hLuyafXPyhTdbF4s_uNhc43).
 - Join [Slack](https://datatalks.club/slack.html) for questions and the [Telegram channel](https://t.me/aidevtoolszoomcamp) for announcements.
 

@@ -18,14 +18,14 @@ Use the `relative_url` filter for internal links:
 
 Example:
 ```markdown
-[platform documentation]({{ '/courses/course-management-platform/' | relative_url }})
+[homework guide]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }})
 ```
 
 Do NOT include `/notes/` prefix in the path - `relative_url` handles this automatically.
 
 Incorrect:
 ```markdown
-[Link text](/notes/courses/course-management-platform/)
+[Link text](/notes/courses/zoomcamp-logistics/homework/)
 ```
 
 ### Images

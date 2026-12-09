@@ -37,13 +37,13 @@ The [Nebius credits guide]({{ '/courses/production-ai-agents-generative-media/ne
 ## Do and submit the coursework
 
 1. Open the module in the course repository and follow its lesson videos, notebooks, and examples.
-2. Read the homework instructions in GitHub, then answer the fields shown in the submission form on the [course platform]. The platform shows deadlines in your timezone. Start with the [Homework 1 instructions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.md) and [submission form](https://datatalks.club/courses/production-ai-agents-generative-mediahomework/module1).
+2. Read the homework instructions in GitHub, then answer the fields shown in the submission form on the [course page]. The course page shows deadlines in your timezone. Start with the [Homework 1 instructions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.md) and [submission form](https://datatalks.club/courses/production-ai-agents-generative-media/2026/homework/module1).
 3. Start your capstone proposal during Module 1 with the [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md). See the [capstone requirements and peer-review timeline]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}).
 4. If you share what you learned publicly, include the post URL in your submission so it can count toward [Learning in Public]({{ '/courses/zoomcamp-logistics/learning-in-public/' | relative_url }}).
 
 ### How do I do Homework 1 and estimate the cost?
 
-Choose a media idea and generate 10 assets in one run. Record startup time, model loading time, and time for each asset. Use the rate for the Nebius GPU and region you used to project the cost per asset at 1,000 assets. The [lesson on measuring costs](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/01-consistent-media-generation-on-serverless-gpus/05-measuring-costs.md) walks through the calculation. Use the [live Homework 1 form](https://datatalks.club/courses/production-ai-agents-generative-mediahomework/module1) for the submission fields and deadline.
+Choose a media idea and generate 10 assets in one run. Record startup time, model loading time, and time for each asset. Use the rate for the Nebius GPU and region you used to project the cost per asset at 1,000 assets. The [lesson on measuring costs](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/01-consistent-media-generation-on-serverless-gpus/05-measuring-costs.md) walks through the calculation. Use the [live Homework 1 form](https://datatalks.club/courses/production-ai-agents-generative-media/2026/homework/module1) for the submission fields and deadline.
 
 ### What if I already ran Homework 1 on my own GPU?
 
@@ -54,5 +54,5 @@ Local runs are accepted. State that you ran it locally, name the GPU, and estima
 [Join the DataTalks.Club Slack workspace](https://datatalks.club/slack.html) and open [course Slack]. Reply in a thread when someone has already raised the topic. For a technical question, include what you tried, where you got stuck, and the relevant error. Share account details only in a DM with the person helping you. See [Asking Questions]({{ '/courses/zoomcamp-logistics/asking-questions/' | relative_url }}) and the [course FAQ]({{ '/courses/production-ai-agents-generative-media/faq/' | relative_url }}). For the other DataTalks.Club channels, see the [Slack guide]({{ '/general/slack/' | relative_url }}).
 
 [Module 1]: https://github.com/DataTalksClub/production-ai-agents-for-media-generation/tree/main/01-consistent-media-generation-on-serverless-gpus
-[course platform]: https://datatalks.club/courses/production-ai-agents-generative-media
+[course page]: https://datatalks.club/courses/production-ai-agents-generative-media
 [course Slack]: https://app.slack.com/client/T01ATQK62F8/C0CEG1BUDKL

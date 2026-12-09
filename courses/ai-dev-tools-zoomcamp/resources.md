@@ -22,7 +22,7 @@ Find all lectures on the [course YouTube playlist](https://www.youtube.com/playl
 
 ## Course platform
 
-Use the [2026 course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) for the schedule and deadlines. You also submit homework and the project there, track scores, and receive peer-review assignments.
+Use the [course page](https://datatalks.club/courses/ai-dev-tools-zoomcamp) on datatalks.club for the schedule and deadlines. You also submit homework and the project there, track scores, and receive peer-review assignments.
 
 ## FAQ
 

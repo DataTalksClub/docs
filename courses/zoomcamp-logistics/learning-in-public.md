@@ -10,8 +10,6 @@ grand_parent: Zoomcamp Logistics
 
 Sharing your progress publicly is a deliberate part of every DataTalks.Club zoomcamp. Posts you share earn leaderboard points and help build your portfolio.
 
-For platform mechanics (link submission UI, link limits per submission type, misuse policy), see [Course Management Platform: Learning in Public]({{ '/courses/course-management-platform/learning-in-public/' | relative_url }}).
-
 For where learning-in-public points fit on the leaderboard, see [Leaderboard]({{ '/courses/zoomcamp-logistics/leaderboard/' | relative_url }}).
 
 ## Benefits
@@ -34,9 +32,23 @@ After completing a unit, module, homework, or project:
 1. Write a short post about what you learned.
 2. Include the course hashtag (`#dezoomcamp`, `#mlzoomcamp`, `#mlopszoomcamp`, `#llmzoomcamp`, etc.).
 3. Tag DataTalks.Club and the lead instructor.
-4. Submit the post link through the course platform when submitting your homework, project, or peer review.
+4. Add the post link to the Learning in public links section of the form when you submit your homework, project, or peer review on datatalks.club.
 
 Each accepted link earns 1 leaderboard point.
+
+## Link limits
+
+Each form accepts a limited number of links:
+
+- Homework submissions: up to 7 links.
+- Project submissions: up to 14 links.
+- Peer reviews: up to 2 links.
+
+## Reporting misuse
+
+Only your own posts about the course count. Documentation pages, other people's content, and unrelated links do not.
+
+Report links in the course Slack channel if they are not the participant's own posts about the course. The cohort lead can remove their points and disable their ability to earn learning-in-public points.
 
 ## Post ideas
 

@@ -15,26 +15,26 @@ The same steps apply regardless of which course you take. Each course's getting-
 Registration works like this:
 
 - Registration is optional. You only need it if you want to receive email updates about the course.
-- The registration link is on the course GitHub page. It is free and usually stays open for the whole cohort.
-- Registration does not create your platform account.
+- The registration form is on the course page on [datatalks.club](https://datatalks.club/courses) and is linked from the course GitHub page. It is free and usually stays open for the whole cohort.
+- Registration is separate from your datatalks.club account. You can register with or without an account.
 - If you register, you receive an email with the cohort schedule when the cohort kicks off. Far-away cohorts: the email arrives closer to the start date.
 - If you do not want email updates, you do not need to register. Just show up when the course starts and be ready to work through the materials.
 
-## Course platform account
+## Your datatalks.club account
 
-The [course management platform](https://courses.datatalks.club/) is the only course account you need. Use it to submit homework, track your score, see deadlines, and submit your project. Sign up with any email - it does not have to match the email you used for optional cohort updates.
+Your [datatalks.club](https://datatalks.club/accounts/login/) account is the only course account you need. Log in with Google, GitHub, Slack, or email and password. Then open your course from the [course list](https://datatalks.club/courses) to submit homework, track your score, see deadlines, and submit your project. Your account email does not have to match the email you used for optional cohort updates.
 
-For the platform UI, see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
+For how submitting works, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}), [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}) and [Peer Review]({{ '/courses/zoomcamp-logistics/peer-review/' | relative_url }}).
 
 ## Course materials
 
-Use the course repository and platform together:
+Use the course repository and the course page together:
 
 - All course materials live in a public GitHub repository (one per course).
 - Star the repo so you can find it later.
 - Module folders contain the lectures, code, and reading.
 - The `cohorts/<year>/` folder holds the active cohort's homework and cohort-specific materials.
-- The course management platform shows the current schedule and deadlines.
+- The course's cohort page on datatalks.club shows the current schedule and deadlines.
 - Pre-recorded lectures live on the [DataTalks.Club YouTube channel](https://www.youtube.com/@DataTalksClub) - one playlist per course.
 
 ## Communication channels

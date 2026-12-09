@@ -8,7 +8,7 @@ grand_parent: Zoomcamp Logistics
 
 # Peer Review
 
-Project scoring is done by peer review. Every participant who submits a project also reviews other participants' projects. For platform UI, see [Course Management Platform: Peer Review]({{ '/courses/course-management-platform/peer-review/' | relative_url }}).
+Project scoring is done by peer review. Every participant who submits a project also reviews other participants' projects.
 
 ## Reasons for peer review
 
@@ -30,19 +30,19 @@ After the project submission deadline:
 
 ## Number of reviews
 
-Typically 3 projects per submission attempt. The exact number is shown on the course platform when you are assigned reviews.
+Typically 3 projects per submission attempt. The exact number is shown on the project's evaluation page when you are assigned reviews.
 
 If you submit in attempt 1 and again in attempt 2, you get a fresh set of projects to review.
 
 ## Assignment timing
 
-Assignments do not appear automatically after the submission form closes. The cohort lead opens peer review separately. Once it is open, the announcement goes to Slack and Telegram. After the announcement, your assigned projects appear on your course platform dashboard.
+Assignments do not appear automatically after the submission form closes. The cohort lead opens peer review separately. Once it is open, the announcement goes to Slack and Telegram. After the announcement, your assigned projects appear on the project's evaluation page (see [How to review](#how-to-review)).
 
 If the announcement has already gone out and you do not see assignments, post in the course Slack channel.
 
 ## Deadline for reviews
 
-Typically one week from when reviews are assigned. The exact deadline is on the course platform.
+Typically one week from when reviews are assigned. The exact deadline is on the project page on datatalks.club.
 
 If you do not complete your reviews by the deadline:
 
@@ -51,6 +51,30 @@ If you do not complete your reviews by the deadline:
 - A failed project means no certificate.
 
 Skipping peer reviews is the most common reason participants who submitted a passing-quality project still do not receive a certificate.
+
+## How to review
+
+Log in to datatalks.club, open the cohort page of your course, and open the project attempt. When peer review is open, the project's evaluation page shows your review progress and the projects selected for you to review.
+
+Open a project from your list to see its evaluation form. The form shows the repository and the commit ID the author submitted, the course-specific review criteria, a field for review comments, and an optional field for the time you spent reviewing. Score each criterion and add comments for your peer. You can add up to 2 learning-in-public links per review.
+
+## Reviewing at the submitted commit
+
+The author submitted a specific commit ID. Review the project as it was at that commit, not the latest version of the repo.
+
+GitHub URL pattern to view a specific commit:
+
+```text
+https://github.com/user/repo/tree/COMMIT_ID
+```
+
+You can browse the project on GitHub at this URL without downloading anything. If you want to run the code locally, check out the project at the submitted commit ID before running.
+
+## Reproducing the project
+
+Reproducing projects you review (running them locally, deploying them) is good learning when you have time.
+
+Sometimes full reproduction is not possible. You may need cloud credentials you do not have, or the setup may take longer than the review window allows. Use your judgment. You can evaluate all the criteria from reading the code and the README without running it.
 
 ## Missing project repo
 
@@ -87,6 +111,16 @@ Good reviews follow these rules:
 - Be specific. "The README is unclear" is less useful than "the README does not explain how to set the GCP credentials."
 - Be reasonable. Most projects have rough edges. Do not penalize a good project for cosmetic issues.
 
+## Plagiarism
+
+If you notice plagiarism while reviewing, give the project zero points for everything and note it in the comments. The cohort lead investigates flagged cases.
+
+Self-plagiarism rules:
+
+- You cannot reuse a project from another course without changes.
+- If you passed attempt one, you cannot submit the same project for attempt two (you would get double the points).
+- If you failed attempt one, you can improve and resubmit for attempt two.
+
 ## Beyond your assignment
 
 You can voluntarily review additional projects. This usually does not earn extra points, but it is useful learning and helps the community.
@@ -101,6 +135,6 @@ Using LLMs to draft reviews is fine. But do not let the LLM do the whole thing w
 
 ## Score timing
 
-After the peer-review window closes, the cohort lead aggregates scores. Final scores typically appear on the course platform 1 to 2 weeks after the review deadline.
+After the peer-review window closes, the cohort lead aggregates scores. Final scores typically appear on the project page and the leaderboard 1 to 2 weeks after the review deadline.
 
 If you do not see your score after that window, post in Slack.

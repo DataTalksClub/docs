@@ -10,8 +10,6 @@ grand_parent: Zoomcamp Logistics
 
 The project is the only thing required for the certificate. This page covers the cross-course logistics. The exact rubric and required components are course-specific - see the project page on the individual course.
 
-For platform UI (where to submit, how the form works), see [Course Management Platform: Projects]({{ '/courses/course-management-platform/projects/' | relative_url }}).
-
 ## Project purpose
 
 A project is a capstone piece of work where you apply what you learned.
@@ -42,7 +40,7 @@ Generally projects are individual work. Each participant earns their own certifi
 
 You can start at any point in the cohort. Most participants start during the last 2 to 3 weeks of modules, once they have seen the relevant material.
 
-The submission window typically opens around 2 to 3 weeks before its deadline, after the last module. Window dates are on the course platform.
+The submission window typically opens around 2 to 3 weeks before its deadline, after the last module. Window dates are on the course's cohort page on datatalks.club.
 
 ## Time commitment
 
@@ -67,6 +65,41 @@ Submitting two different projects across the two windows is possible but not the
 
 Skipping attempt 1 and only submitting in attempt 2 is fine.
 
+## How to submit
+
+[Project submission walkthrough](https://www.loom.com/share/8f99d25893de4fb8aaa95c0395c740b6)
+
+Log in to datatalks.club and open the cohort page of your course from the [course list](https://datatalks.club/courses). The Projects list shows each project attempt with its deadline. Open an attempt to see its brief, the evaluation criteria, and the submission form when it is open.
+
+The form asks for:
+
+- GitHub repository - URL to your public project repository.
+- Commit ID - the specific commit hash for your submission. Use the first seven characters of the commit hash.
+- Learning in public links - links to your posts about the project, up to 14 per project (see [Learning in Public]({{ '/courses/zoomcamp-logistics/learning-in-public/' | relative_url }})).
+- Time spent on project - number of hours invested.
+- FAQ contribution - share insights for the [Course FAQ]({{ '/courses/faq/' | relative_url }}).
+
+## Certificate name and display name
+
+Your certificate name and display name are separate. You set both on the enrollment page of your cohort (Edit Enrollment Details), for example [Data Engineering Zoomcamp 2025 enrollment](https://datatalks.club/courses/de-zoomcamp-2025/enrollment):
+
+- Display name appears on the leaderboard. You can keep it anonymous if you prefer.
+- Certificate name is what gets printed on your certificate. It is saved to your account and used for all your course certificates.
+
+Set your certificate name before certificates are issued. Otherwise you may end up with a placeholder.
+
+## Commit ID
+
+Reviewers look at your repo at the commit ID you submitted, not the latest version. If you keep committing after submission, update the commit ID in the form so reviewers see what you intended them to review.
+
+To check a specific commit on GitHub, use:
+
+```text
+https://github.com/user/repo/tree/COMMIT_ID
+```
+
+This is what reviewers will see. To run the project locally at that commit, check out the commit ID after fetching the repo.
+
 ## Resubmitting before the deadline
 
 You can resubmit any number of times before the deadline closes. Only the latest submission counts.
@@ -75,7 +108,6 @@ Common reasons to resubmit:
 
 - You found a bug and pushed a fix. Update the commit ID in the form to match.
 - You added more learning-in-public links and want them counted.
-- You forgot to set your certificate name.
 
 Once the form is closed, no more updates are accepted. A typo in a link or a wrong commit ID cannot be fixed after the deadline.
 
@@ -134,6 +166,19 @@ Avoid these repo problems:
 
 ## After submitting
 
-You can share your project freely. Your project goes into the project gallery on the course platform after the cohort and is a great portfolio piece. Share on LinkedIn, X, your personal site.
+You can share your project freely. Your project goes into the course's project gallery on datatalks.club and is a great portfolio piece. Share on LinkedIn, X, your personal site.
 
 For sharing in Slack, use the appropriate promotion channel (`#shameless-promotion`, `#interesting-content`) following the [promotion rules]({{ '/general/guidelines/promotion/' | relative_url }}).
+
+## Project gallery
+
+Each course has a project gallery with the submitted projects of all its cohorts. You can filter it by cohort and project attempt. Browse past projects for inspiration.
+
+<img src="{{ '/assets/images/zoomcamp-logistics/project-gallery.png' | relative_url }}" alt="Project gallery on datatalks.club" width="80%">
+
+Galleries per course:
+
+- [Machine Learning Zoomcamp projects](https://datatalks.club/courses/ml-zoomcamp/projects)
+- [Data Engineering Zoomcamp projects](https://datatalks.club/courses/de-zoomcamp/projects)
+- [LLM Zoomcamp projects](https://datatalks.club/courses/llm-zoomcamp/projects)
+- [MLOps Zoomcamp projects](https://datatalks.club/courses/mlops-zoomcamp/projects)

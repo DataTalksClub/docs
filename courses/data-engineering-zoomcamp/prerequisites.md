@@ -44,7 +44,7 @@ Plan around this schedule:
 - One week each for modules 2 to 6.
 - Two to three weeks for the final project.
 
-Plan for 10 to 15 hours per week. Past cohorts' actual time data is visible on the [2024](https://courses.datatalks.club/de-zoomcamp-2024/dashboard) and [2025](https://courses.datatalks.club/de-zoomcamp-2025/dashboard) dashboards.
+Plan for 10 to 15 hours per week. Past cohorts' actual time data is visible on the [2024](https://datatalks.club/courses/de-zoomcamp-2024/dashboard) and [2025](https://datatalks.club/courses/de-zoomcamp-2025/dashboard) dashboards.
 
 ## You do not need
 

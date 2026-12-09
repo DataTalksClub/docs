@@ -11,7 +11,7 @@ has_children: true
 
 AI Dev Tools Zoomcamp is a free, hands-on course on AI-native software engineering. You use AI developer tools to build, test, and deploy software. You also extend and audit it without losing engineering discipline.
 
-The 2026 cohort starts on August 31, 2026. [Register for the free cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) and use the [2026 course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) for the schedule, deadlines, homework submissions, and scores.
+The 2026 cohort starts on August 31, 2026. [Register for the free cohort](https://datatalks.club/courses/ai-dev-tools-zoomcamp#register) and use the [course page](https://datatalks.club/courses/ai-dev-tools-zoomcamp) on datatalks.club for the schedule, deadlines, homework submissions, and scores.
 
 ## Docs order
 

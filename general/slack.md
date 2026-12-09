@@ -58,7 +58,7 @@ Channels dedicated to specific DataTalks.Club zoomcamp courses. Join your course
 - [`#course-ai-dev-tools-zoomcamp`](https://app.slack.com/client/T01ATQK62F8/C09HWT76L95): AI Dev Tools Zoomcamp
 - [`#course-stocks-analytics-zoomcamp`](https://app.slack.com/client/T01ATQK62F8/C06L1RTF10F): Stock Market Analytics course
 - [`#course-ai-hero`](https://app.slack.com/client/T01ATQK62F8/C0A3L8BC6F8): AI Hero course
-- [`#course-management-platform`](https://app.slack.com/client/T01ATQK62F8/C06EKF95CQ3): Course management platform development
+- [`#course-management-platform`](https://app.slack.com/client/T01ATQK62F8/C06EKF95CQ3): Development of the course pages on datatalks.club (homework, projects, leaderboard)
 
 You can learn more about our courses in the [guide to free online courses at DataTalks.Club](https://datatalks.club/blog/guide-to-free-online-courses-at-datatalks-club.html).
 

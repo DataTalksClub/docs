@@ -14,7 +14,7 @@ One example from past cohorts is the "Ingestion with dlt" workshop in the Data E
 
 ## Schedule
 
-Workshops are inserted between modules in the cohort schedule. The exact week varies per cohort and is announced when the cohort schedule is published. The [course management platform](https://courses.datatalks.club/) shows when each workshop runs alongside the modules and shows the deadlines. The cohort folder in the GitHub repo (`cohorts/<year>/`) has the workshop materials.
+Workshops are inserted between modules in the cohort schedule. The exact week varies per cohort and is announced when the cohort schedule is published. The course's cohort page on [datatalks.club](https://datatalks.club/courses) shows when each workshop runs alongside the modules and shows the deadlines. The cohort folder in the GitHub repo (`cohorts/<year>/`) has the workshop materials.
 
 ## Optional, like homework
 
@@ -40,10 +40,10 @@ If you cannot attend live, watch the recording afterwards. The workshop homework
 
 ## Submission
 
-Workshop homework is submitted through the [course platform](https://courses.datatalks.club/), where it appears alongside the modules with its own form and deadline. For platform mechanics, see [Course Management Platform: Homework]({{ '/courses/course-management-platform/homework/' | relative_url }}).
+Workshop homework is submitted on the cohort page on [datatalks.club](https://datatalks.club/courses), where it appears in the homework list with its own form and deadline. For how to submit, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}).
 
 ## Sequencing
 
-Workshops fit between modules. The cohort schedule on the course platform shows the order. Generally a workshop has its own week and you can pause your normal module work to do it.
+Workshops fit between modules. The cohort schedule on the cohort page shows the order. Generally a workshop has its own week and you can pause your normal module work to do it.
 
 If you are running ahead, you can start the next module while waiting for the workshop.

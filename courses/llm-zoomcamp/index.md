@@ -26,4 +26,4 @@ Read in this order:
 3. The pages in this section - what is specific to the LLM Zoomcamp (curriculum, environment, project rubric, LLM-specific resources).
 4. The [LLM Zoomcamp FAQ](/faq/llm-zoomcamp.html) - module-specific and technical questions from previous cohorts.
 
-For platform mechanics (where to click on the submission form, how the leaderboard appears), see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
+For how to submit homework and projects on datatalks.club and how the leaderboard works, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}), [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}) and [Leaderboard]({{ '/courses/zoomcamp-logistics/leaderboard/' | relative_url }}).

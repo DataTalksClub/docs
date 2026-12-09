@@ -31,7 +31,7 @@ These rules apply if you join late:
 
 Use this order:
 
-1. Open the course on the [course management platform](https://courses.datatalks.club/) - it has the current schedule and deadlines.
+1. Open the course in the [course list on datatalks.club](https://datatalks.club/courses) - its cohort page has the current schedule and deadlines.
 2. Open the course's GitHub repo and find the `cohorts/<year>/` folder - it has the homework files and cohort-specific materials.
 3. Register for email updates if you want them (see [Joining a Cohort]({{ '/courses/zoomcamp-logistics/joining/' | relative_url }})).
 4. Watch the videos for the modules you missed.
@@ -61,7 +61,7 @@ Materials do not change drastically between cohorts, so anything you study now w
 
 ## After deadlines pass
 
-The submission form on the course platform closes when the deadline passes.
+The submission form on datatalks.club closes when the deadline passes.
 
 After that:
 

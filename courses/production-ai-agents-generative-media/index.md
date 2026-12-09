@@ -11,7 +11,7 @@ has_children: true
 
 Production AI Agents for Generative Media is a free, open-source (MIT), project-based course by Nebius and DataTalks.Club. You build, scale, and monitor agents that run image, video, and audio models on serverless GPUs.
 
-The first cohort starts on Monday, November 16, 2026. The live cohort is application only, and applications are open until Monday, November 30, 2026. [Apply for the cohort](https://datatalks.club/courses/production-ai-agents-generative-media) and use the [course platform](https://datatalks.club/courses/production-ai-agents-generative-media) for deadlines, homework submissions, and scores.
+The first cohort starts on Monday, November 16, 2026. The live cohort is application only, and applications are open until Monday, November 30, 2026. [Apply for the cohort](https://datatalks.club/courses/production-ai-agents-generative-media) and use the [course page](https://datatalks.club/courses/production-ai-agents-generative-media) on datatalks.club for deadlines, homework submissions, and scores.
 
 ## Links
 

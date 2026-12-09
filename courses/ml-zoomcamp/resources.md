@@ -42,15 +42,11 @@ The lectures are pre-recorded:
 
 The course is mostly self-paced. Only a kickoff and occasional updates are streamed live. If new videos are added or workshops are scheduled, they are announced in Slack and Telegram.
 
-## Course Platform
+## Course Page
 
-The [course management platform](https://datatalks.club/courses/ml-zoomcamp) is where you submit homework, track your progress, and submit your projects.
+The [ML Zoomcamp page](https://datatalks.club/courses/ml-zoomcamp) on datatalks.club is where you register, see the schedule, submit homework, track your progress, and submit your projects.
 
-<div align="center">
-  <img src="{{ '/assets/images/ml-zoomcamp/ml-zoomcamp-course-platform-schedule.png' | relative_url }}" alt="ML Zoomcamp course platform schedule" width="80%">
-</div>
-
-For the platform UI in detail, see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
+For how submitting works, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}) and [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}) in Zoomcamp Logistics.
 
 ## Slack
 

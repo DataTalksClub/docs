@@ -40,4 +40,4 @@ For the canonical curriculum (videos, code, exact homework), see the [GitHub rep
 
 ## Homework and project
 
-We score homework during the live cohort and show it on the leaderboard, but it isn't required for the certificate. To earn the certificate, submit a passing final project and complete the required peer reviews during the live cohort. See [Project]({{ '/courses/ai-dev-tools-zoomcamp/project/' | relative_url }}) for the course requirements and the [course platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp) for exact deadlines.
+We score homework during the live cohort and show it on the leaderboard, but it isn't required for the certificate. To earn the certificate, submit a passing final project and complete the required peer reviews during the live cohort. See [Project]({{ '/courses/ai-dev-tools-zoomcamp/project/' | relative_url }}) for the course requirements and the [course page](https://datatalks.club/courses/ai-dev-tools-zoomcamp) on datatalks.club for exact deadlines.

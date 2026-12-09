@@ -14,14 +14,14 @@ Course registration is optional. Register only if you want email updates for a c
 If you register, you may receive:
 
 - A kickoff email near the cohort start.
-- Links to the course platform, repository, Slack, and announcements.
+- Links to the course page, repository, Slack, and announcements.
 - Important deadline or project reminders.
 
 The [DataTalks.Club newsletter](https://datatalks.club/newsletter.html) goes out weekly with course and community updates. If you stop receiving it, you may have unsubscribed before. Re-subscribe from the newsletter page.
 
 ## Homework submission confirmations
 
-When you submit homework on the course platform, you receive a confirmation email from `courses@dtcdev.click` summarizing what you submitted:
+When you submit homework on datatalks.club, you receive a confirmation email from `courses@dtcdev.click` summarizing what you submitted:
 
 <img src="{{ '/assets/images/zoomcamp-logistics/homework-submission-email.jpg' | relative_url }}" alt="Homework submission confirmation email" width="80%">
 

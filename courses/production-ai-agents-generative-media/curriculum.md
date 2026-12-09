@@ -25,7 +25,7 @@ For the canonical curriculum (videos, code, exact homework), see the [GitHub rep
 - Friday, January 29, 2027: capstone submission, attempt 2.
 - Friday, February 5, 2027: final peer review, attempt 2.
 
-Check the [course platform](https://datatalks.club/courses/production-ai-agents-generative-media) for exact deadlines.
+Check the [course page](https://datatalks.club/courses/production-ai-agents-generative-media) on datatalks.club for exact deadlines.
 
 ## Modules
 

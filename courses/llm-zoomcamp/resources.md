@@ -47,13 +47,13 @@ Main video links:
 
 For how live sessions work in general (timing, where to watch, recordings), see [Live Sessions]({{ '/courses/zoomcamp-logistics/live-sessions/' | relative_url }}).
 
-## Course Platform
+## Course Page
 
-Use the [LLM Zoomcamp 2026 course page](https://datatalks.club/courses/llm-zoomcamp) on the course management platform. There you submit homework, track progress, and submit your project.
+Use the [LLM Zoomcamp page](https://datatalks.club/courses/llm-zoomcamp) on datatalks.club. There you submit homework, track progress, and submit your project.
 
-For the platform UI in detail, see [Course Management Platform]({{ '/courses/course-management-platform/' | relative_url }}).
+For how submitting works, see [Homework]({{ '/courses/zoomcamp-logistics/homework/' | relative_url }}) and [Final Project]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}) in Zoomcamp Logistics.
 
-To register for the live cohort, use the [LLM Zoomcamp signup form](https://courses.datatalks.club/register/llm-zoomcamp/).
+To register for the live cohort, use the [LLM Zoomcamp signup form](https://datatalks.club/courses/llm-zoomcamp#register).
 
 ## Slack
 
