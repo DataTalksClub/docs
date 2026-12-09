@@ -12,6 +12,16 @@ permalink: /
 How our free courses and community work: Zoomcamp guides, course logistics, Slack and community guidelines, events.
 {: .fs-6 .fw-300 }
 
-## Community
+## Start here
 
-New to DataTalks.Club? Start with the [Slack guide]({{ '/general/slack/' | relative_url }}). It explains how to join our Slack, which channels to use, and how to get help. Then read the [Community Guidelines]({{ '/general/guidelines/' | relative_url }}).
+### Taking a course
+
+Read [Before You Start]({{ '/courses/zoomcamp-logistics/before-you-start/' | relative_url }}) for the cost, schedule and time a Zoomcamp takes.
+
+### New to the community
+
+Start with the [Slack guide]({{ '/general/slack/' | relative_url }}), then read the [Community Guidelines]({{ '/general/guidelines/' | relative_url }}).
+
+### Looking for an answer
+
+Check [Quick Lookup]({{ '/courses/zoomcamp-logistics/quick-lookup/' | relative_url }}) or search the [course FAQ](https://datatalks.club/faq/).
