@@ -13,9 +13,9 @@ The DataTalks.Club Slack is where our community talks. Thousands of data scienti
 
 ## How to Join
 
-Request access on the [Slack page](/slack). Tell us a little about yourself, or ask an existing member you know to vouch for you. Course participants are approved automatically. Once you are approved, you get a single-use invitation to join the workspace. Then join the channels you are interested in.
+Request access on the [Slack page](https://datatalks.club/slack) and tell us a little about yourself. Ask a member who knows you to vouch for you, or submit a post from your verified LinkedIn profile for the community team to review.
 
-If something goes wrong, use the "Need help with Slack?" option on the same page and the community team will help.
+Once your request is approved, we email you a single-use invitation that expires after 24 hours. If it expires or you cannot join, open your Slack request to see what to do next.
 
 ## How to Get Help
 
@@ -120,6 +120,6 @@ Casual conversations and community fun:
 
 ## Help With Slack Itself
 
-If you haven't received an invite, or the invite link doesn't work, use the "Need help with Slack?" option on the [Slack page](/slack) to contact the community team. They reply with the next step.
+If you haven't received an invitation or can't use it, [open your Slack request](https://datatalks.club/community/slack/) to check its status.
 
 For how Slack itself works (threads, search, channels, notifications), see the [Slack Help Center](https://slack.com/help).
