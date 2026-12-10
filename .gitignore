@@ -27,4 +27,4 @@ playwright/.cache/
 # See: https://en.wikipedia.org/wiki/.DS_Store
 .DS_Store
 
-slack
+/slack

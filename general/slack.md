@@ -3,7 +3,7 @@ title: "Slack"
 layout: default
 nav_order: 1
 parent: General
-has_children: false
+has_children: true
 description: "What the DataTalks.Club Slack is, how to join it, which channels to use, and how to get help."
 ---
 
@@ -13,7 +13,10 @@ The DataTalks.Club Slack is where our community talks. Thousands of data scienti
 
 ## How to Join
 
-Request access on the [Slack page](https://datatalks.club/slack) and tell us a little about yourself. Ask a member who knows you to vouch for you, or submit a post from your verified LinkedIn profile for the community team to review.
+Request access on the [Slack page](https://datatalks.club/slack) and tell us a little about yourself. There are two ways to get approved:
+
+- [Member vouching]({{ '/general/slack/vouching/' | relative_url }}) - ask a current Slack member to vouch for your request
+- [LinkedIn verification]({{ '/general/slack/linkedin-verification/' | relative_url }}) - submit a short public post from your verified LinkedIn profile
 
 Once your request is approved, we email you a single-use invitation that expires after 24 hours. If it expires or you cannot join, open your Slack request to see what to do next.
 
