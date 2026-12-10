@@ -33,8 +33,8 @@ Ideas: a marketing studio, podcast producer, video localization, storybook gener
 
 ## Timeline
 
-- Module 1 (November 16 to 29): pick your records, get the first GPU generation working, and fill in the capstone proposal template.
-- Modules 2 to 4 (November 30 to December 20): teaching, with the capstone brief in Module 4.
+- Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and fill in the capstone proposal template.
+- Modules 2 to 4 (December 7 to 27): teaching, with the capstone brief in Module 4.
 - Attempt 1: submit by January 15, 2027, and complete peer reviews by January 22, 2027.
 - Attempt 2: submit by January 29, 2027, and complete the final peer reviews by February 5, 2027.
 - Submission and peer-review deadlines are 23:59:59 UTC on these dates.
