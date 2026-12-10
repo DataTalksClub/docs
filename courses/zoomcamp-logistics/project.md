@@ -166,13 +166,13 @@ Avoid these repo problems:
 
 ## After submitting
 
-You can share your project freely. Your project goes into the course's project gallery on datatalks.club and is a great portfolio piece. Share on LinkedIn, X, your personal site.
+You can share your project freely. Your project goes into the project gallery on datatalks.club and is a great portfolio piece. Share on LinkedIn, X, your personal site.
 
 For sharing in Slack, use the appropriate promotion channel (`#shameless-promotion`, `#interesting-content`) following the [promotion rules]({{ '/general/guidelines/promotion/' | relative_url }}).
 
 ## Project gallery
 
-Each course has a project gallery with the submitted projects of all its cohorts. You can filter it by cohort and project attempt. Browse past projects for inspiration.
+The [project gallery](https://datatalks.club/courses/projects) lists submitted projects from every course and cohort. Filter it by course, cohort and project. Browse past projects for inspiration.
 
 <img src="{{ '/assets/images/zoomcamp-logistics/project-gallery.png' | relative_url }}" alt="Project gallery on datatalks.club" width="80%">
 
