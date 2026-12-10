@@ -8,7 +8,7 @@ has_children: false
 
 # Capstone Project
 
-For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}). For this course, follow the requirements here. The canonical version is in the [projects folder](https://github.com/DataTalksClub/open-source-llm-zoomcamp/tree/main/projects) of the repository.
+For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}). For this course, follow the requirements here. The canonical version is in the [projects folder](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md) of the repository.
 
 ## Goal
 
