@@ -140,9 +140,9 @@ The full rubric for the current cohort is on the project page on datatalks.club,
 
 Use past projects to calibrate scope:
 
-- [LLM Zoomcamp 2025 projects](https://datatalks.club/courses/llm-zoomcamp/projects?year=2025)
-- [LLM Zoomcamp 2024 projects](https://datatalks.club/courses/llm-zoomcamp/projects?year=2024)
-- Browse all cohorts in the [LLM Zoomcamp project gallery](https://datatalks.club/courses/llm-zoomcamp/projects). See [Project gallery]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}#project-gallery) for how to use it.
+- [LLM Zoomcamp 2025 projects](https://datatalks.club/courses/projects?course=llm-zoomcamp&cohort=2025)
+- [LLM Zoomcamp 2024 projects](https://datatalks.club/courses/projects?course=llm-zoomcamp&cohort=2024)
+- Browse all cohorts in the [LLM Zoomcamp project gallery](https://datatalks.club/courses/projects?course=llm-zoomcamp). See [Project gallery]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}#project-gallery) for how to use it.
 
 ## Portfolio focus
 

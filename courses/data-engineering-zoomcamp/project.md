@@ -77,9 +77,9 @@ For when the certificate is issued and how to add it to LinkedIn, see [Certifica
 
 Use these examples to calibrate scope:
 
-- [2025 cohort projects](https://datatalks.club/courses/de-zoomcamp/projects?year=2025)
-- [2024 cohort projects](https://datatalks.club/courses/de-zoomcamp/projects?year=2024)
-- [All cohorts in the project gallery](https://datatalks.club/courses/de-zoomcamp/projects)
+- [2025 cohort projects](https://datatalks.club/courses/projects?course=de-zoomcamp&cohort=2025)
+- [2024 cohort projects](https://datatalks.club/courses/projects?course=de-zoomcamp&cohort=2024)
+- [All cohorts in the project gallery](https://datatalks.club/courses/projects?course=de-zoomcamp)
 - [Community projects gallery](https://datatalksclub-projects.streamlit.app/)
 - [2023 examples](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/cohorts/2023/project.md)
 - [2022 examples](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/cohorts/2022/project.md)

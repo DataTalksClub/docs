@@ -110,8 +110,8 @@ The earliest you can receive your certificate is after the final project's peer-
 
 Use these examples to calibrate scope:
 
-- [ML Zoomcamp 2025 projects](https://datatalks.club/courses/ml-zoomcamp/projects?year=2025)
-- Browse all cohorts in the [ML Zoomcamp project gallery](https://datatalks.club/courses/ml-zoomcamp/projects).
+- [ML Zoomcamp 2025 projects](https://datatalks.club/courses/projects?course=ml-zoomcamp&cohort=2025)
+- Browse all cohorts in the [ML Zoomcamp project gallery](https://datatalks.club/courses/projects?course=ml-zoomcamp).
 
 ## Portfolio focus
 

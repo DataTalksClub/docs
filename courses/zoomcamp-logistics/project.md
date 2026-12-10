@@ -178,7 +178,7 @@ Each course has a project gallery with the submitted projects of all its cohorts
 
 Galleries per course:
 
-- [Machine Learning Zoomcamp projects](https://datatalks.club/courses/ml-zoomcamp/projects)
-- [Data Engineering Zoomcamp projects](https://datatalks.club/courses/de-zoomcamp/projects)
-- [LLM Zoomcamp projects](https://datatalks.club/courses/llm-zoomcamp/projects)
-- [MLOps Zoomcamp projects](https://datatalks.club/courses/mlops-zoomcamp/projects)
+- [Machine Learning Zoomcamp projects](https://datatalks.club/courses/projects?course=ml-zoomcamp)
+- [Data Engineering Zoomcamp projects](https://datatalks.club/courses/projects?course=de-zoomcamp)
+- [LLM Zoomcamp projects](https://datatalks.club/courses/projects?course=llm-zoomcamp)
+- [MLOps Zoomcamp projects](https://datatalks.club/courses/projects?course=mlops-zoomcamp)
