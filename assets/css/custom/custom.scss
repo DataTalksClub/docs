@@ -150,4 +150,42 @@ figure.highlight {
       transform: translateY(-1px);
     }
   }
+}
+
+// Brand asset previews (general/brand-assets): capped thumbnails on
+// contrasting grounds. The PNG/SVG download links serve the full-size
+// originals; only the previews are capped here. Kept in sync with the
+// main website's docs stylesheet, which styles the same classes.
+.brand-preview {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 15rem;
+  object-fit: contain;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.brand-preview-logo {
+  max-width: 22rem;
+}
+
+.brand-preview-avatar {
+  max-width: 12rem;
+  max-height: 12rem;
+}
+
+.brand-preview-icon {
+  max-width: 10rem;
+  max-height: 8rem;
+}
+
+.brand-preview-light {
+  background-color: #f1f3f5;
+  border: 1px solid #d6d9e8;
+}
+
+.brand-preview-dark {
+  background-color: #1f2933;
 } 
