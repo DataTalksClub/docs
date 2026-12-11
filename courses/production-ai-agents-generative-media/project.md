@@ -33,11 +33,15 @@ Ideas: a marketing studio, podcast producer, video localization, storybook gener
 
 ## Timeline
 
-- Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and fill in the capstone proposal template.
+- Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and, if it helps, use the capstone proposal template to plan your idea.
 - Modules 2 to 4 (December 7 to 27): teaching, with the capstone brief in Module 4.
 - Attempt 1: submit by January 15, 2027, and complete peer reviews by January 22, 2027.
 - Attempt 2: submit by January 29, 2027, and complete the final peer reviews by February 5, 2027.
 - Submission and peer-review deadlines are 23:59:59 UTC on these dates.
+
+## Do I have to submit a proposal?
+
+No. A separate capstone proposal is not required, and there is nothing to hand in before the final submission. The [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md) is optional: use it to plan your idea if it helps. You can also discuss your idea in the course Slack if you want feedback, but you don't have to. The final project submission is a separate step with its own deadlines, described above.
 
 ## Peer review
 

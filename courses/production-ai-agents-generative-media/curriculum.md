@@ -16,7 +16,7 @@ For the canonical curriculum (videos, code, exact homework), see the [GitHub rep
 
 - Tuesday, November 10, 2026: Module 0, Welcome, live (together with the pre-course Live Q&A).
 - Monday, November 16, 2026: course launch, live.
-- November 16 to December 6: Module 1 (three weeks). Homework 1 (due Monday, December 7, 23:59 UTC) and the capstone proposal.
+- November 16 to December 6: Module 1 (three weeks). Homework 1 (due Monday, December 7, 23:59 UTC) and the optional capstone proposal template.
 - December 7 to 13: Module 2. Homework 2, due Monday, December 14, 23:59 UTC.
 - December 14 to 20: Module 3. Homework 3 (leaderboard), due Monday, December 21, 23:59 UTC.
 - December 21 to 27: Module 4. Capstone brief, no homework (teaching ends Sunday, December 27).
@@ -41,7 +41,7 @@ Module 1: Consistent Media Generation on Serverless GPUs
 - Containers for generative AI, serving versus batch inference.
 - Measuring startup, load, and generation costs.
 - Homework 1, GPU Media Worker: your creative idea goes in, and an asset plus the cost per asset and the self-host breakeven come out.
-- Capstone proposal.
+- Optional capstone proposal template.
 
 Module 2: Multi-Agent Media Workflows
 

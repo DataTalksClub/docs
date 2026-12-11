@@ -38,7 +38,7 @@ The [Nebius credits guide]({{ '/courses/production-ai-agents-generative-media/ne
 
 1. Open the module in the course repository and follow its lesson videos, notebooks, and examples.
 2. Read the homework instructions in GitHub, then answer the fields shown in the submission form on the [course page]. The course page shows deadlines in your timezone. Start with the [Homework 1 instructions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/homework.md) and [submission form](https://datatalks.club/courses/production-ai-agents-generative-media/2026/homework/module1).
-3. Start your capstone proposal during Module 1 with the [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md). See the [capstone requirements and peer-review timeline]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}).
+3. Optionally plan your capstone during Module 1 with the [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md). A separate proposal is not required. See the [capstone requirements and peer-review timeline]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}).
 4. If you share what you learned publicly, include the post URL in your submission so it can count toward [Learning in Public]({{ '/courses/zoomcamp-logistics/learning-in-public/' | relative_url }}).
 
 ### How do I do Homework 1 and estimate the cost?

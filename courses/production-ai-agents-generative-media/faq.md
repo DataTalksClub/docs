@@ -66,6 +66,10 @@ No minimum. CPU-only work and the agent run on a laptop (Python 3.11 is enough),
 
 Not after the submission form closes. Catch up at your own pace and aim for the second capstone attempt.
 
+## Do I have to submit a capstone proposal?
+
+No. A separate proposal is not required. The [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md) is optional, so use it to plan your idea if it helps. You can also discuss your idea in the course Slack, but you don't have to. The final project submission is a separate step, see the [capstone project page]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}).
+
 ## What makes a capstone stand out?
 
 Explain the challenges you hit and how you solved them (cost, errors, performance), and show that you understand the system rather than only prompting a coding agent.
