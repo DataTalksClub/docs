@@ -13,7 +13,15 @@ If you don't know a current DataTalks.Club Slack member who can vouch for you, y
 
 ## Before you start
 
-Make sure your LinkedIn profile displays the identity verification badge. You also need an open [Slack request](https://datatalks.club/community/slack/) so you have your personal post template and verification code.
+Make sure your LinkedIn profile displays the identity verification badge. It sits next to your name:
+
+<img src="{{ '/assets/images/slack/linkedin-verification-badge.png' | relative_url }}" alt="LinkedIn profile header with the identity verification badge, a check mark in a shield, next to the member's name" width="80%">
+
+LinkedIn's About this member dialog lists it under Verifications:
+
+<img src="{{ '/assets/images/slack/linkedin-identity-verification.png' | relative_url }}" alt="LinkedIn's About this member dialog with Identity listed under Verifications" width="80%">
+
+You also need an open [Slack request](https://datatalks.club/community/slack/) so you have your personal post template and verification code.
 
 ## How to submit your post
 
