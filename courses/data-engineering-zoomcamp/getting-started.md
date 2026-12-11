@@ -40,13 +40,15 @@ The [DataTalks.Club YouTube channel](https://www.youtube.com/@DataTalksClub) has
 
 ## Set up your environment
 
-The DE Zoomcamp uses Docker, Terraform, GCP, and Python. See [Environment Setup]({{ '/courses/data-engineering-zoomcamp/environment-setup/' | relative_url }}) for the choices you need to make (local vs Codespaces vs GCP VM, GCP signup, OS-specific notes).
+Module 1 runs locally with Python, DuckDB, Git, and uv. You do not need Docker, Terraform, or a cloud account to start. See [Environment Setup]({{ '/courses/data-engineering-zoomcamp/environment-setup/' | relative_url }}) for the choices you need to make (local vs Codespaces vs GCP VM, GCP signup, OS-specific notes).
 
 You can start before the cohort begins to get setup out of the way.
 
 ## Start Module 1
 
-Begin with [Docker, Postgres, and Terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform). Module 1 gets two weeks because environment setup can be challenging.
+Begin with [Python, SQL, and Ingestion](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-python-sql-ingestion). Module 1 gets two weeks because environment setup can be challenging.
+
+The earlier Docker, Postgres, and Terraform lessons are still available as optional reference material in [01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform). The 2026 cohort version is archived in [cohorts/2026/01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/cohorts/2026/01-docker-terraform).
 
 For what each module covers, see [Curriculum]({{ '/courses/data-engineering-zoomcamp/curriculum/' | relative_url }}).
 

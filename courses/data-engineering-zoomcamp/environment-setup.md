@@ -8,7 +8,9 @@ has_children: false
 
 # Environment Setup
 
-The Data Engineering Zoomcamp uses Docker, Terraform, Google Cloud Platform (GCP), and Python. This page covers the high-level setup decisions. For detailed step-by-step setup, follow the videos in [Module 1](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform).
+Module 1 runs locally with Python, DuckDB, Git, and uv. You do not need Docker, Terraform, or a cloud account to start. This page covers the high-level setup decisions. For detailed step-by-step setup, follow [Module 1: Python, SQL, and Ingestion](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-python-sql-ingestion).
+
+The earlier Docker, Terraform, and GCP setup lessons are kept as optional reference material in [01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform). The 2026 cohort version is archived in [cohorts/2026/01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/cohorts/2026/01-docker-terraform).
 
 ## Runtime environment
 
@@ -33,7 +35,7 @@ GCP VM (Compute Engine):
 
 The course uses GCP for storage (GCS), data warehouse (BigQuery), and (optionally) compute (Compute Engine, Dataproc).
 
-New GCP accounts get $300 in free credits. This is enough for the entire course if you stop resources when you do not need them.
+You do not need a GCP account for Module 1. New GCP accounts get $300 in free credits. This is enough for the entire course if you stop resources when you do not need them.
 
 Common signup issues:
 
@@ -47,7 +49,7 @@ If GCP signup is impossible for you, you can complete the course locally using P
 
 For Terraform and the workflow tools to access GCP, you need a service account JSON key.
 
-- Create a service account with appropriate roles (BigQuery Admin, Storage Admin, etc.) - the module 1 video walks through this.
+- Create a service account with appropriate roles (BigQuery Admin, Storage Admin, etc.) - the optional [01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform) lessons walk through this.
 - Download the JSON key.
 - Set the `GOOGLE_APPLICATION_CREDENTIALS` environment variable to the path of the key file.
 
