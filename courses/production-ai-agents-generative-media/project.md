@@ -56,7 +56,7 @@ Capstones are peer-reviewed against an 8-area rubric. Peers score each area 0, 1
 - Reproducibility: the run is reproducible from public MIT code, with pinned versions and inputs.
 - Presentation: the work is shared publicly with a clear write-up of what was built, how to run it, and the results.
 
-To pass, submit your project, review peers, and share your work publicly. See the repository for the full score descriptions.
+To pass, submit your project, review peers, and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in the two submission attempts.
 
 ## Certificate
 
