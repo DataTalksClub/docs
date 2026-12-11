@@ -16,7 +16,7 @@ For the canonical curriculum (videos, code, exact homework), see the [GitHub rep
 
 - Tuesday, November 10, 2026: Module 0, Welcome, live (together with the pre-course Live Q&A).
 - Monday, November 16, 2026: course launch, live.
-- November 16 to December 6: Module 1 (three weeks). Homework 1 (due Monday, December 7, 23:59 UTC) and the optional capstone proposal template.
+- November 16 to December 6: Module 1 (three weeks). Homework 1 (due Friday, December 11, 23:59 UTC) and the optional capstone proposal template.
 - December 7 to 13: Module 2. Homework 2, due Monday, December 14, 23:59 UTC.
 - December 14 to 20: Module 3. Homework 3 (leaderboard), due Monday, December 21, 23:59 UTC.
 - December 21 to 27: Module 4. Capstone brief, no homework (teaching ends Sunday, December 27).
