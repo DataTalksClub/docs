@@ -49,7 +49,7 @@ If GCP signup is impossible for you, you can complete the course locally using P
 
 For Terraform and the workflow tools to access GCP, you need a service account JSON key.
 
-- Create a service account with appropriate roles (BigQuery Admin, Storage Admin, etc.) - the optional [01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/01-docker-terraform) lessons walk through this.
+- Create a service account with appropriate roles (BigQuery Admin, Storage Admin, etc.) - the optional [2026 cohort 01-docker-terraform](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/cohorts/2026/01-docker-terraform) lessons walk through this.
 - Download the JSON key.
 - Set the `GOOGLE_APPLICATION_CREDENTIALS` environment variable to the path of the key file.
 
