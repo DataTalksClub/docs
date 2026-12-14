@@ -29,6 +29,18 @@ Vouching is a trust signal for the whole community. If a vouched-for member is c
 
 ## Don't know a current member?
 
-You can still join by proving you own a verified LinkedIn profile. See [LinkedIn verification]({{ '/general/slack/linkedin-verification/' | relative_url }}).
+If you don't know a member who can vouch for you, you can ask for a vouch on social media. You can use this option without a verified LinkedIn profile.
+
+### Sample social post
+
+Copy the post below and replace the placeholder with the personal vouch link from your [Slack request](https://datatalks.club/community/slack/). You can include a sentence about what you're learning or building to help members get to know you.
+
+> Hi! I'm learning with DataTalks.Club and would like to join the Slack community. If you're already a member, would you be open to taking a look at my profile and vouching for me?
+>
+> Here's my vouch link: [your personal vouch link]
+>
+> Thanks!
+
+If you have a verified LinkedIn profile, you can also use [LinkedIn verification]({{ '/general/slack/linkedin-verification/' | relative_url }}).
 
 For channels and community habits, return to the [Slack guide]({{ '/general/slack/' | relative_url }}).
