@@ -73,17 +73,14 @@ Each attempt uses the evaluation criteria for its track. Standard has 11 criteri
 - Reliability: a killed run resumes without redoing finished work.
 - Observability: a trace per request, plus metrics, logs, and a dashboard.
 - Reproducibility: the run is reproducible from public MIT code, with pinned versions and inputs.
-- Presentation: public sharing, scored as described below.
+- <a name="presentation"></a>Sharing your project.
+  - 0 points. The participant has not published a post or write-up about the project.
+  - 1 point. The participant published a post about the project on social media.
+  - 2 points. The participant published a detailed blog post about the project and shared a link to it on social media.
 
-Research projects can earn up to 22 points including Presentation. Reviewers award 0, 2 or 4 points for each experiment criterion. [Project evaluation criteria in the course repository](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#project-evaluation-criteria)
+Research projects can earn up to 22 points. Reviewers award 0, 2 or 4 points for each experiment criterion. Research uses the same 0 to 2 scale for sharing your project. [Project evaluation criteria in the course repository](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#project-evaluation-criteria)
 
-## Presentation
-
-Presentation scores how you share the project.
-
-- 0 points with no public post.
-- 1 point for a social post about the project.
-- 2 points for a detailed blog post about the project that you share on social media. Include the links in your submission.
+If you share your project publicly, include the links in your submission. Explain what you made, how you built or tested it and what you learned.
 
 ## Peer review and certificate
 
