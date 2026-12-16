@@ -12,11 +12,13 @@ For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/cour
 
 ## Goal
 
-Build a project that generates media on Nebius Serverless AI and publish the source code. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The earliest submission deadline is January 7, 2027 (Attempt 0).
+Build a project that generates media on Nebius Serverless AI and publish the source code. Choose the Standard track to build a media generation system or the Research track to test an idea about media generation. The earliest submission deadline is January 7, 2027 (Attempt 0). [Track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#choose-a-track)
 
 ## Standard requirements
 
-- A multimodal agent that uses at least 2 GPU media models (any combination of image, video, and audio), with an agent that has 2 or more tools.
+Run the agent on one record first, then use the same workflow for the batch.
+
+- A multimodal agent with at least two tools and at least two GPU media models for image, video or audio.
 - An async workload: the agent orchestrates long-running GPU jobs with job IDs, state persistence, and resume, not blocking calls.
 - Assets stored in object storage.
 - A batch run: 100 records for image and audio assets, 10 records for video assets.
@@ -25,16 +27,29 @@ Build a project that generates media on Nebius Serverless AI and publish the sou
 - An SLO and a cost report.
 - Proof that a killed run resumes without redoing finished work.
 - Runs on Nebius Serverless AI (Jobs, Endpoints) as the reference execution layer.
-- The code is open source (MIT), OpenAI- and S3-compatible.
+- Release the code under the MIT license and explain how to connect to the model API and object storage. The course examples use an OpenAI-compatible API for LLM calls and an S3-compatible API for object storage.
 
-Bring your own records: a CSV or JSONL file with an id column. Records go in, generated media comes out.
+Bring a CSV or JSONL file with an `id` field. For a product ad generator, each record could contain a product ID, product name, photo URL and short campaign brief. Include a small sample that a reviewer can run.
+
+## Research requirements
+
+Run an experiment that answers a question about media generation.
+
+- State a hypothesis about media generation. For example, can a smaller image model produce acceptable product photos at a lower cost?
+- Run a baseline and the approach you want to test on the same inputs. Generate real media on Nebius Serverless AI and show examples from both runs. Explain how you chose the sample.
+- Check the quality of the outputs and record a measure that fits your hypothesis, such as cost per accepted result, generation time or peak GPU memory.
+- Publish your code, inputs or instructions for obtaining them, model versions, run commands and results so a reviewer can repeat the comparison.
+
+Choose the architecture, number of models and sample size that fit your experiment.
 
 Explore [project ideas for both tracks](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/ideas.md).
 
 ## Timeline
 
+Choose one attempt and finish the assigned reviews by its review deadline.
+
 - Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and, if it helps, use the capstone proposal template to plan your idea.
-- Modules 2 to 4 (December 7 to 27): teaching, with the capstone brief in Module 4.
+- Modules 2 to 4 (December 7 to 27) cover the remaining lessons. The course platform lists the project guide, evaluation criteria and attempts in Projects. [Project guide](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project-guide)
 - [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0): submit by January 7, 2027, and complete peer reviews by January 12, 2027.
 - Attempt 1: submit by January 15, 2027, and complete peer reviews by January 22, 2027.
 - Attempt 2: submit by January 29, 2027, and complete the final peer reviews by February 5, 2027.
@@ -44,9 +59,9 @@ Explore [project ideas for both tracks](https://github.com/DataTalksClub/product
 
 No. A separate capstone proposal is not required, and there is nothing to hand in before the final submission. The [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md) is optional: use it to plan your idea if it helps. You can also discuss your idea in the course Slack if you want feedback, but you don't have to. The final project submission is a separate step with its own deadlines, described above.
 
-## Peer review
+## Project evaluation criteria
 
-The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 22:
+Use the evaluation criteria for the track you review. The live form currently shows the Standard criteria. Its 11 criteria are worth up to 2 points each, for a maximum of 22.
 
 - Problem description: who needs the media, what each run produces and what it helps them do.
 - System: a working end-to-end system on Nebius Serverless AI with the required batch.
@@ -56,10 +71,20 @@ The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 
 - Reliability: a killed run resumes without redoing finished work.
 - Observability: a trace per request, plus metrics, logs, and a dashboard.
 - Reproducibility: the run is reproducible from public MIT code, with pinned versions and inputs.
-- Presentation: the work is shared publicly with a clear write-up of what was built, how to run it, and the results.
+- Presentation: public sharing, scored as described below.
 
-You can pass with fewer than three media types if you earn a sufficient total score. To pass, submit your project, review three peers and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in all three submission attempts.
+Research projects can earn up to 22 points including Presentation. Reviewers award 0, 2 or 4 points for each experiment criterion. [Project evaluation criteria in the course repository](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#project-evaluation-criteria)
 
-## Certificate
+## Presentation
 
-A certificate is not confirmed yet. We will update this page when that is decided.
+Presentation scores how you share the project.
+
+- 0 points with no public post.
+- 1 point for a social post about the project.
+- 2 points for a detailed blog post about the project that you share on social media. Include the links in your submission.
+
+## Peer review and certificate
+
+Submit the finished project and complete three peer reviews on the course platform. State your track in your repository README. Use the evaluation criteria for the track of each project you review.
+
+Each criterion contributes to the total. Focus on the criteria that fit your project. The course team will announce the minimum score for a certificate after reviewing how the peer review scores are distributed. We expect a well-executed, interesting project to pass.
