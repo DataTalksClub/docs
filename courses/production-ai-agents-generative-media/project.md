@@ -12,7 +12,7 @@ For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/cour
 
 ## Goal
 
-Build a project that generates media and publish the source code. You can run your capstone on Nebius Serverless AI, your own GPU hardware, or another provider. The same review criteria apply to a project regardless of where it runs. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The first submission deadline is January 15, 2027.
+Build a project that generates media on Nebius Serverless AI and publish the source code. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The first submission deadline is January 15, 2027.
 
 ## Standard requirements
 
@@ -24,6 +24,7 @@ Build a project that generates media and publish the source code. You can run yo
 - Observability: a trace per request that answers why this cost and why this long, plus metrics, logs, and a dashboard.
 - An SLO and a cost report.
 - Proof that a killed run resumes without redoing finished work.
+- Runs on Nebius Serverless AI (Jobs, Endpoints) as the reference execution layer.
 - The code is open source (MIT), OpenAI- and S3-compatible.
 
 Bring your own records: a CSV or JSONL file with an id column. Records go in, generated media comes out.
@@ -47,7 +48,7 @@ No. A separate capstone proposal is not required, and there is nothing to hand i
 The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 22:
 
 - Problem description: who needs the media, what each run produces and what it helps them do.
-- System: a working end-to-end system with the required batch.
+- System: a working end-to-end system on Nebius Serverless AI with the required batch.
 - Agent: at least two tools, orchestrating long-running GPU jobs with job IDs and persisted state.
 - Image generation, audio generation and video generation each have their own score. For each medium, show the GPU model's outputs in object storage.
 - Cost: a cost report that explains the cost per asset or per request.
@@ -60,4 +61,4 @@ You can pass with fewer than three media types if you earn a sufficient total sc
 
 ## Certificate
 
-To earn the course certificate, pass the capstone and complete peer review in the live cohort. Projects run on your own GPU or with another provider are eligible under the same rules. See the [course certificate requirements](https://datatalks.club/courses/production-ai-agents-generative-media#certificate-heading).
+A certificate is not confirmed yet. We will update this page when that is decided.
