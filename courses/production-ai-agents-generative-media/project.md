@@ -12,7 +12,7 @@ For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/cour
 
 ## Goal
 
-Build a project that generates media on Nebius Serverless AI and publish the source code. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The first submission deadline is January 15, 2027.
+Build a project that generates media on Nebius Serverless AI and publish the source code. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The earliest submission deadline is January 7, 2027 (Attempt 0).
 
 ## Standard requirements
 
@@ -35,6 +35,7 @@ Explore [project ideas for both tracks](https://github.com/DataTalksClub/product
 
 - Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and, if it helps, use the capstone proposal template to plan your idea.
 - Modules 2 to 4 (December 7 to 27): teaching, with the capstone brief in Module 4.
+- [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0): submit by January 7, 2027, and complete peer reviews by January 12, 2027.
 - Attempt 1: submit by January 15, 2027, and complete peer reviews by January 22, 2027.
 - Attempt 2: submit by January 29, 2027, and complete the final peer reviews by February 5, 2027.
 - Submission and peer-review deadlines are 23:59:59 UTC on these dates.
@@ -57,7 +58,7 @@ The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 
 - Reproducibility: the run is reproducible from public MIT code, with pinned versions and inputs.
 - Presentation: the work is shared publicly with a clear write-up of what was built, how to run it, and the results.
 
-You can pass with fewer than three media types if you earn a sufficient total score. To pass, submit your project, review three peers and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in the two submission attempts.
+You can pass with fewer than three media types if you earn a sufficient total score. To pass, submit your project, review three peers and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in all three submission attempts.
 
 ## Certificate
 
