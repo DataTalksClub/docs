@@ -8,13 +8,13 @@ has_children: false
 
 # Capstone Project
 
-For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}). For this course, follow the requirements here. The canonical version is in the [projects folder](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md) of the repository.
+For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/courses/zoomcamp-logistics/project/' | relative_url }}). The course-specific requirements and tracks are in the [projects folder](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md) of the repository.
 
 ## Goal
 
-Build a production multimodal agent and share it publicly. The capstone starts in Module 1 and has its first submission deadline on January 15, 2027.
+Build a project that generates media on Nebius Serverless AI and publish the source code. Standard projects follow the requirements below. Research projects are built around an experiment. See the [track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#two-tracks). The first submission deadline is January 15, 2027.
 
-## Requirements
+## Standard requirements
 
 - A multimodal agent that uses at least 2 GPU media models (any combination of image, video, and audio), with an agent that has 2 or more tools.
 - An async workload: the agent orchestrates long-running GPU jobs with job IDs, state persistence, and resume, not blocking calls.
@@ -29,7 +29,7 @@ Build a production multimodal agent and share it publicly. The capstone starts i
 
 Bring your own records: a CSV or JSONL file with an id column. Records go in, generated media comes out.
 
-Ideas: a marketing studio, podcast producer, video localization, storybook generator, product ad agent, or paper-to-explainer video.
+Explore [project ideas for both tracks](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/ideas.md).
 
 ## Timeline
 
@@ -45,18 +45,19 @@ No. A separate capstone proposal is not required, and there is nothing to hand i
 
 ## Peer review
 
-Capstones are peer-reviewed against an 8-area rubric. Peers score each area 0, 1, or 2:
+The Standard rubric has 11 criteria worth up to 2 points each, for a maximum of 22:
 
+- Problem description: who needs the media, what each run produces and what it helps them do.
 - System: a working end-to-end system on Nebius Serverless AI with the required batch.
 - Agent: at least two tools, orchestrating long-running GPU jobs with job IDs and persisted state.
-- Media: at least two GPU media models, with assets stored in object storage.
+- Image generation, audio generation and video generation each have their own score. For each medium, show the GPU model's outputs in object storage.
 - Cost: a cost report that explains the cost per asset or per request.
 - Reliability: a killed run resumes without redoing finished work.
 - Observability: a trace per request, plus metrics, logs, and a dashboard.
 - Reproducibility: the run is reproducible from public MIT code, with pinned versions and inputs.
 - Presentation: the work is shared publicly with a clear write-up of what was built, how to run it, and the results.
 
-To pass, submit your project, review peers, and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in the two submission attempts.
+You can pass with fewer than three media types if you earn a sufficient total score. To pass, submit your project, review three peers and share your work publicly. See the [2026 cohort rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/cohorts/2026/review_criteria/mediagen-capstone.yaml) for the score descriptions used in the two submission attempts.
 
 ## Certificate
 
