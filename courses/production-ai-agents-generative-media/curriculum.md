@@ -80,4 +80,4 @@ Module 4: Evaluation, Observability and Production
 
 ## Homework and capstone
 
-Homework 1 to 3 is peer-reviewed in the live cohort. See [Capstone Project]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}) for the capstone requirements and review rubric. A certificate is not confirmed yet.
+Homework 1 to 3 is peer-reviewed in the live cohort. See [Capstone Project]({{ '/courses/production-ai-agents-generative-media/project/' | relative_url }}) for the capstone requirements and review rubric.
