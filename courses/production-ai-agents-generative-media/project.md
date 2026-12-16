@@ -12,7 +12,7 @@ For the shared project rules, see [Final Project (Zoomcamp Logistics)]({{ '/cour
 
 ## Goal
 
-Build a project that generates media on Nebius Serverless AI and publish the source code. Choose the Standard track to build a media generation system or the Research track to test an idea about media generation. The earliest submission deadline is January 7, 2027 (Attempt 0). [Track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#choose-a-track)
+Build a project that generates media on Nebius Serverless AI and publish the source code. Choose the Standard track to build a media generation system or the Research track to test an idea about media generation. Standard Attempt 0 has the earliest submission deadline, January 7, 2027. [Track descriptions](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#choose-a-track)
 
 ## Standard requirements
 
@@ -46,13 +46,15 @@ Explore [project ideas for both tracks](https://github.com/DataTalksClub/product
 
 ## Timeline
 
-Choose one attempt and finish the assigned reviews by its review deadline.
+Choose an attempt for your track and finish the assigned reviews by its review deadline.
 
 - Module 1 (November 16 to December 6): pick your records, get the first GPU generation working, and, if it helps, use the capstone proposal template to plan your idea.
 - Modules 2 to 4 (December 7 to 27) cover the remaining lessons. The course platform lists the project guide, evaluation criteria and attempts in Projects. [Project guide](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project-guide)
-- [Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0): submit by January 7, 2027, and complete peer reviews by January 12, 2027.
-- Attempt 1: submit by January 15, 2027, and complete peer reviews by January 22, 2027.
-- Attempt 2: submit by January 29, 2027, and complete the final peer reviews by February 5, 2027.
+- [Standard Attempt 0](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0): submit by January 7, 2027, and complete peer reviews by January 12, 2027.
+- [Standard Attempt 1](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-1): submit by January 15, 2027, and complete peer reviews by January 22, 2027.
+- [Standard Attempt 2](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-2): submit by January 29, 2027, and complete peer reviews by February 5, 2027.
+- [Research Attempt 1](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-1): submit by January 15, 2027, and complete peer reviews by January 22, 2027. [Evaluation criteria](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-1/criteria)
+- [Research Attempt 2](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-2): submit by January 29, 2027, and complete peer reviews by February 5, 2027. [Evaluation criteria](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-2/criteria)
 - Submission and peer-review deadlines are 23:59:59 UTC on these dates.
 
 ## Do I have to submit a proposal?
@@ -61,7 +63,7 @@ No. A separate capstone proposal is not required, and there is nothing to hand i
 
 ## Project evaluation criteria
 
-Use the evaluation criteria for the track you review. The live form currently shows the Standard criteria. Its 11 criteria are worth up to 2 points each, for a maximum of 22.
+Each attempt uses the evaluation criteria for its track. Standard has 11 criteria worth up to 2 points each, for a maximum of 22.
 
 - Problem description: who needs the media, what each run produces and what it helps them do.
 - System: a working end-to-end system on Nebius Serverless AI with the required batch.
