@@ -20,12 +20,12 @@ For the canonical curriculum (videos, code, exact homework), see the [GitHub rep
 - December 7 to 13: Module 2. Homework 2, due Monday, December 14, 23:59 UTC.
 - December 14 to 20: Module 3. Homework 3 (leaderboard), due Monday, December 21, 23:59 UTC.
 - December 21 to 27: Module 4. Capstone brief, no homework (teaching ends Sunday, December 27).
-- Thursday, January 7, 2027: capstone submission, Standard Attempt 0.
-- Tuesday, January 12, 2027: peer review, Standard Attempt 0.
-- Friday, January 15, 2027: capstone submission, Standard Attempt 1 and Research Attempt 1.
-- Friday, January 22, 2027: peer review, Standard Attempt 1 and Research Attempt 1.
-- Friday, January 29, 2027: capstone submission, Standard Attempt 2 and Research Attempt 2.
-- Friday, February 5, 2027: peer review, Standard Attempt 2 and Research Attempt 2.
+- Thursday, January 7, 2027: capstone submission, Capstone Project (Attempt 0) and Research Project (Attempt 0).
+- Tuesday, January 12, 2027: peer review, Capstone Project (Attempt 0) and Research Project (Attempt 0).
+- Friday, January 15, 2027: capstone submission, Capstone Project (Attempt 1) and Research Project (Attempt 1).
+- Friday, January 22, 2027: peer review, Capstone Project (Attempt 1) and Research Project (Attempt 1).
+- Friday, January 29, 2027: capstone submission, Capstone Project (Attempt 2) and Research Project (Attempt 2).
+- Friday, February 5, 2027: peer review, Capstone Project (Attempt 2) and Research Project (Attempt 2).
 
 Capstone submission and peer review deadlines are 23:59:59 UTC. [Project guide](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project-guide)
 
