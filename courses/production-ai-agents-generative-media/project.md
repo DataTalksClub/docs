@@ -35,6 +35,8 @@ Bring a CSV or JSONL file with an `id` field. For a product ad generator, each r
 
 Run an experiment that answers a question about media generation.
 
+This is our first time running the Research track. The evaluation criteria are a draft. Share what you want to test, how you would measure it, and which criteria are unclear or hard to apply in [#course-ai-mediagen](https://app.slack.com/client/T01ATQK62F8/C0CEG1BUDKL). We will use your feedback to adjust the criteria to fit the kinds of experiments you want to run.
+
 - State a hypothesis about media generation. For example, can a smaller image model produce acceptable product photos at a lower cost?
 - Run a baseline and the approach you want to test on the same inputs. Generate real media on Nebius Serverless AI and show examples from both runs. Explain how you chose the sample.
 - Check the quality of the outputs and record a measure that fits your hypothesis, such as cost per accepted result, generation time or peak GPU memory.
@@ -79,7 +81,7 @@ Each attempt uses the evaluation criteria for its track. Standard has 11 criteri
   - 1 point. The participant published a post about the project on social media.
   - 2 points. The participant published a detailed blog post about the project and shared a link to it on social media.
 
-Research projects can earn up to 22 points. Reviewers award 0, 2 or 4 points for each experiment criterion. Research uses the same 0 to 2 scale for sharing your project. [Project evaluation criteria in the course repository](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#project-evaluation-criteria)
+Research projects can earn up to 24 points under the draft criteria. The five experiment criteria use scores of 0, 2 or 4. A media generation run for the experiment on Nebius Serverless AI earns 2 points if the submission identifies the Job or Endpoint used. Sharing your project uses the same 0 to 2 scale as Standard. [Research evaluation criteria](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#research-evaluation-criteria)
 
 If you share your project publicly, include the links in your submission. Explain what you made, how you built or tested it and what you learned.
 
