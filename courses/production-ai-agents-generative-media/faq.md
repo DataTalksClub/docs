@@ -24,15 +24,15 @@ No. The models run as Jobs and Endpoints on Nebius Serverless AI, so there is no
 
 ## Can I apply after the course starts?
 
-Yes. Applications are currently open for the 2026 cohort. Approved late joiners can use the recordings and submit work that is still open. The same application criteria and approval process apply. [Apply here](https://datatalks.club/courses/production-ai-agents-generative-media).
+Applications for the 2026 cohort are closed. You can [register your interest in the next cohort](https://datatalks.club/courses/production-ai-agents-generative-media#register) or [use the course materials at your own pace](https://datatalks.club/courses/production-ai-agents-generative-media).
 
 ## Do I have to attend live sessions?
 
 No. Lectures are pre-recorded, and live classes are not mandatory. The pre-course Live Q&A, the course launch, and the weekly office hour are live.
 
-## Why do I have to apply?
+## Why did the 2026 cohort require an application?
 
-The live cohort has limited seats, so it is application only. Tell us what you are building. We review every application, usually within 2 business days.
+The live cohort had limited seats. We asked applicants what they were building and reviewed each application.
 
 ## What if I am not approved?
 
