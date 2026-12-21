@@ -41,5 +41,6 @@ Membership is not tied only to LLM Zoomcamp. It also includes:
 
 - [AI Shipping Labs](https://aishippinglabs.com/?utm_source=docs&utm_medium=referral&utm_campaign=llm_zoomcamp_2026_june&utm_content=homepage)
 - [Events and workshops](https://aishippinglabs.com/events?utm_source=docs&utm_medium=referral&utm_campaign=llm_zoomcamp_2026_june&utm_content=events)
+- [AI Engineering Buildcamp: from RAG to agents](https://aishippinglabs.com/courses/ai-buildcamp), the paid cohort course
 
 For questions, ask on [Slack]({{ '/general/slack/' | relative_url }}).
