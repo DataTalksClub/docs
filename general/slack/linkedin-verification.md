@@ -21,11 +21,11 @@ LinkedIn's About this member dialog lists it under Verifications:
 
 <img src="{{ '/assets/images/slack/linkedin-identity-verification.png' | relative_url }}" alt="LinkedIn's About this member dialog with Identity listed under Verifications" width="80%">
 
-You also need an open [Slack request](https://datatalks.club/community/slack/) so you have your personal post template and verification code.
+You also need an open [Slack request](https://datatalks.club/community/slack) so you have your personal post template and verification code.
 
 ## How to submit your post
 
-1. Open your [Slack request](https://datatalks.club/community/slack/) and copy the post template.
+1. Open your [Slack request](https://datatalks.club/community/slack) and copy the post template.
 2. Create a new post from your verified LinkedIn profile and set the audience to Anyone so our reviewers can view it.
 3. Type @DataTalksClub and pick the official DataTalksClub company page from LinkedIn's suggestions.
 4. Keep the community link https://datatalks.club/slack in the post.
@@ -37,7 +37,7 @@ You also need an open [Slack request](https://datatalks.club/community/slack/) s
 - The community team reviews submitted posts daily.
 - Once your request is approved, we email you a single-use Slack invitation valid for 24 hours.
 - You can delete your LinkedIn post after your request is approved.
-- If the invitation expires unused, open your [Slack request](https://datatalks.club/community/slack/) and choose Request manual addition.
+- If the invitation expires unused, open your [Slack request](https://datatalks.club/community/slack) and choose Request manual addition.
 
 ## Know someone in Slack already?
 

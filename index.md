@@ -24,4 +24,4 @@ Start with the [Slack guide]({{ '/general/slack/' | relative_url }}), then read 
 
 ### Looking for an answer
 
-Check [Quick Lookup]({{ '/courses/zoomcamp-logistics/quick-lookup/' | relative_url }}) or search the [course FAQ](https://datatalks.club/faq/).
+Check [Quick Lookup]({{ '/courses/zoomcamp-logistics/quick-lookup/' | relative_url }}) or search the [course FAQ](https://datatalks.club/faq).

@@ -13,7 +13,7 @@ We have seen a high volume of spam and scam messages in DataTalks.Club Slack. To
 
 ## How vouching works
 
-1. Request access on the [Slack request page](https://datatalks.club/community/slack/) and tell us a little about yourself.
+1. Request access on the [Slack request page](https://datatalks.club/community/slack) and tell us a little about yourself.
 2. Open your Slack request and copy your personal vouch link.
 3. Send the link to a current DataTalks.Club Slack member, or share it in a social post. Your application answers stay private.
 4. A member who hasn't met you can check your public profile before deciding whether to vouch for you.
@@ -21,7 +21,7 @@ We have seen a high volume of spam and scam messages in DataTalks.Club Slack. To
 
 ## If your invitation expires
 
-If the invitation expires unused or doesn't work, open your [Slack request](https://datatalks.club/community/slack/) and choose Request manual addition.
+If the invitation expires unused or doesn't work, open your [Slack request](https://datatalks.club/community/slack) and choose Request manual addition.
 
 ## Responsibility for members who vouch
 
@@ -33,7 +33,7 @@ If you don't know a member who can vouch for you, you can ask for a vouch on soc
 
 ### Sample social post
 
-Copy the post below and replace the placeholder with the personal vouch link from your [Slack request](https://datatalks.club/community/slack/). You can include a sentence about what you're learning or building to help members get to know you.
+Copy the post below and replace the placeholder with the personal vouch link from your [Slack request](https://datatalks.club/community/slack). You can include a sentence about what you're learning or building to help members get to know you.
 
 > Hi! I'm learning with DataTalks.Club and would like to join the Slack community. If you're already a member, would you be open to taking a look at my profile and vouching for me?
 >

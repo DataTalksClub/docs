@@ -10,7 +10,7 @@ parent: Courses
 
 The DataTalks.Club FAQ contains answers to frequently asked questions from the community. Each course has its own comprehensive FAQ covering general questions, module-specific topics, and technical issues.
 
-[Visit the FAQ website](/faq/)
+[Visit the FAQ website](/faq)
 
 ## Available Course FAQs
 

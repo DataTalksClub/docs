@@ -25,7 +25,7 @@ Once your request is approved, we email you a single-use invitation that expires
 Ask in a public channel, not in a DM. That way others can help you, and the answer helps the next person with the same question. A few habits get you a faster answer:
 
 - Pick the one channel that fits your question and post it there once. Course questions go to your course channel, career questions to `#career-questions`.
-- Check the FAQ first. Every zoomcamp has a [FAQ](/faq/), and Slack search often finds the same error already answered.
+- Check the FAQ first. Every zoomcamp has a [FAQ](/faq), and Slack search often finds the same error already answered.
 - Don't ask to ask. Post the question itself, not "Can I ask about X?".
 - Put the details in a thread. Write a short summary in the channel and paste the error, code, and logs in the thread.
 - Copy and paste errors and code as text inside triple backticks. Don't post screenshots of code, and never photos of your screen.
@@ -123,6 +123,6 @@ Casual conversations and community fun:
 
 ## Help With Slack Itself
 
-If you haven't received an invitation or can't use it, [open your Slack request](https://datatalks.club/community/slack/) to check its status.
+If you haven't received an invitation or can't use it, [open your Slack request](https://datatalks.club/community/slack) to check its status.
 
 For how Slack itself works (threads, search, channels, notifications), see the [Slack Help Center](https://slack.com/help).
