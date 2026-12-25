@@ -20,13 +20,14 @@ Peer review serves several purposes:
 
 ## How it works
 
-After the project submission deadline:
+A project attempt moves through four steps. The project page on datatalks.club always shows the step you are in, what comes next and the date.
 
-1. Each project is randomly assigned to several reviewers (typically 3 reviewers per project).
-2. Each participant who submitted is assigned several projects to review (typically 3).
-3. Reviewers score each project against the course's rubric.
-4. The final project score is aggregated from the reviewer scores.
-5. Reviewers earn points for completing reviews on time.
+1. You submit your project by the submission deadline. From the first day the project page shows both the submission deadline and the peer-review deadline.
+2. Submissions close shortly after the deadline. The platform then assigns each project to several reviewers and gives each participant who submitted several projects to review (typically 3).
+3. You score each assigned project against the course's rubric by the peer-review deadline.
+4. After peer review closes, the platform aggregates the reviewer scores into the final project score and emails you the result.
+
+Reviewers earn points for completing reviews on time.
 
 ## Number of reviews
 
@@ -36,13 +37,25 @@ If you submit in attempt 1 and again in attempt 2, you get a fresh set of projec
 
 ## Assignment timing
 
-Assignments do not appear automatically after the submission form closes. The cohort lead opens peer review separately. Once it is open, the announcement goes to Slack and Telegram. After the announcement, your assigned projects appear on the project's evaluation page (see [How to review](#how-to-review)).
+The platform assigns reviews itself after submissions close. Nobody opens peer review by hand, and you do not need to wait for an announcement in Slack or Telegram.
 
-If the announcement has already gone out and you do not see assignments, post in the course Slack channel.
+- Before the deadline, the project page says when peer review starts ("Peer review starts after ...") and by when the reviews are due.
+- After submissions close, the project page says "Reviews are not assigned yet" until the assignment is done.
+- When your reviews are assigned, you get an email with the subject "Peer review is open" and links to the projects you review. If you turned submission emails off in your profile, you do not get this email.
+- The same list appears on the project's peer-reviews page (see [How to review](#how-to-review)). The project page shows how many of your reviews are done and a "Review your peers" button.
+
+If a day has passed since the time shown as "Peer review starts after ..." and the page still says reviews are not assigned, post in the course Slack channel.
+
+Only participants who submitted the project get assigned reviews. If you did not submit, you can still open the peer-reviews page and volunteer to review projects, but these reviews do not count toward passing.
 
 ## Deadline for reviews
 
-Typically one week from when reviews are assigned. The exact deadline is on the project page on datatalks.club.
+Typically one week after the submission deadline. You can find the exact date in four places:
+
+- on the project page, from the first day
+- on the cohort page, next to the project ("Peer review by")
+- in the submission confirmation email
+- in the "Peer review is open" email
 
 If you do not complete your reviews by the deadline:
 
@@ -54,7 +67,9 @@ Skipping peer reviews is the most common reason participants who submitted a pas
 
 ## How to review
 
-Log in to datatalks.club, open the cohort page of your course, and open the project attempt. When peer review is open, the project's evaluation page shows your review progress and the projects selected for you to review.
+Log in to datatalks.club, open the cohort page of your course, and open the project attempt. During peer review the project page shows how many of your reviews are done, the deadline and a "Review your peers" button. The button and the link in the "Peer review is open" email lead to the same peer-reviews page.
+
+The peer-reviews page lists the projects assigned to you and the state of each review. Before reviews are assigned, it shows when peer review starts and by when the reviews are due.
 
 Open a project from your list to see its evaluation form. The form shows the repository and the commit ID the author submitted, the course-specific review criteria, a field for review comments, and an optional field for the time you spent reviewing. Score each criterion and add comments for your peer. You can add up to 2 learning-in-public links per review.
 
@@ -135,6 +150,6 @@ Using LLMs to draft reviews is fine. But do not let the LLM do the whole thing w
 
 ## Score timing
 
-After the peer-review window closes, the cohort lead aggregates scores. Final scores typically appear on the project page and the leaderboard 1 to 2 weeks after the review deadline.
+The platform scores the project itself after peer review closes. The project page shows the time ("Scoring runs after ..."). You then get an email with the subject "Scores available", and your score appears on the project's results page and on the leaderboard.
 
-If you do not see your score after that window, post in Slack.
+If two days have passed since that time and you do not see your score, post in Slack.
