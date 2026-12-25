@@ -51,7 +51,7 @@ Follow these rules:
 - Posting the same content in multiple channels is not allowed
 - Posting promotional content outside of these 4 channels is not allowed
 - One promotional post per week in total across all four promotion channels (see below)
-- Don't include more than one link per post
+- Every promotion post needs exactly one link in the `Link` field (`Registration link` in `#events`). Posts without a link in that field are removed automatically. If your offer is invite-only or a private beta, link to a public page or waitlist.
 - Non-relevant topics aren't allowed
 - If what you promote isn't free, you should mention the price
 - Don't share files like docx documents or pdf, use these channels only for sharing links
