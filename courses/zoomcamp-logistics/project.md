@@ -40,7 +40,7 @@ Generally projects are individual work. Each participant earns their own certifi
 
 You can start at any point in the cohort. Most participants start during the last 2 to 3 weeks of modules, once they have seen the relevant material.
 
-The submission window typically opens around 2 to 3 weeks before its deadline, after the last module. Window dates are on the course's cohort page on datatalks.club.
+The submission window typically opens around 2 to 3 weeks before its deadline, after the last module. Window dates are on the course's cohort page on datatalks.club. The submission form closes automatically 12 hours after the published deadline.
 
 ## Time commitment
 
@@ -100,16 +100,16 @@ https://github.com/user/repo/tree/COMMIT_ID
 
 This is what reviewers will see. To run the project locally at that commit, check out the commit ID after fetching the repo.
 
-## Resubmitting before the deadline
+## Resubmitting before the form closes
 
-You can resubmit any number of times before the deadline closes. Only the latest submission counts.
+You can resubmit any number of times before the form closes. Only the latest submission counts.
 
 Common reasons to resubmit:
 
 - You found a bug and pushed a fix. Update the commit ID in the form to match.
 - You added more learning-in-public links and want them counted.
 
-Once the form is closed, no more updates are accepted. A typo in a link or a wrong commit ID cannot be fixed after the deadline.
+Once the form is closed, no more updates are accepted. A typo in a link or a wrong commit ID cannot be fixed after the form closes.
 
 ## Dataset
 

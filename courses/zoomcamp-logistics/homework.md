@@ -39,8 +39,8 @@ Deadlines work like this:
 
 After the deadline:
 
-- The course team closes the submission form. Submitting is no longer possible after that.
-- You can no longer submit for leaderboard points.
+- The submission form closes automatically 12 hours after the published deadline. Until it closes, you can submit or update your answers.
+- Once the form closes, you can no longer submit for leaderboard points.
 - Existing submissions stay.
 - You can still do the homework on your own and push it to your repo.
 
@@ -67,9 +67,9 @@ Open a homework to see its questions and the submission form, for example [Data 
 - FAQ contribution - a link to your pull request or issue for the [Course FAQ]({{ '/courses/faq/' | relative_url }}) (optional).
 - Problems or comments (optional).
 
-You can change your submission until the deadline. Only your last submission counts.
+You can change your submission until the form closes. Only your last submission counts.
 
-After the deadline, the homework is scored. The homework page then shows the correct answers and your score, and the points appear on the [leaderboard]({{ '/courses/zoomcamp-logistics/leaderboard/' | relative_url }}).
+After the form closes, the homework is scored. The homework page then shows the correct answers and your score, and the points appear on the [leaderboard]({{ '/courses/zoomcamp-logistics/leaderboard/' | relative_url }}).
 
 ## Repository contents
 
@@ -100,7 +100,7 @@ If your answer is far from any option, double-check the question and the dataset
 
 ## Solutions
 
-Solutions are usually published in the course repository after the deadline closes, under `cohorts/<year>/<module>/`. If you do not see them, ask in Slack. They may not be published yet, or community contributions to the FAQ may have the breakdown.
+Solutions are usually published in the course repository after the submission form closes, under `cohorts/<year>/<module>/`. If you do not see them, ask in Slack. They may not be published yet, or community contributions to the FAQ may have the breakdown.
 
 ## Quizzes vs free-form answers
 

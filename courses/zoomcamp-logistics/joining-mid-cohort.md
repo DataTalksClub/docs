@@ -23,7 +23,7 @@ The main thing you may lose is leaderboard points for past homework.
 These rules apply if you join late:
 
 - Optional registration for course updates usually stays open the whole cohort.
-- Past homework deadlines are missed (no individual extensions).
+- You can submit homework while its form is open. There are no individual extensions.
 - The project window is at the end of the cohort - that determines the certificate.
 - Homework is not required for certification.
 
@@ -61,7 +61,7 @@ Materials do not change drastically between cohorts, so anything you study now w
 
 ## After deadlines pass
 
-The submission form on datatalks.club closes when the deadline passes.
+Homework and project submission forms on datatalks.club close automatically 12 hours after the published deadline. You can still submit or update your work during those 12 hours.
 
 After that:
 
